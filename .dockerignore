@@ -1,0 +1,5 @@
+.git
+*.md
+.env*
+vendor
+web/sites/*/files
