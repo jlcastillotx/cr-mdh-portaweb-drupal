@@ -63,6 +63,12 @@ $media_bucket = $env('MEDIA_BUCKET', '');
 if ($media_bucket !== '') {
   $settings['s3fs.use_s3_for_public'] = TRUE;
   $settings['s3fs.use_s3_for_private'] = TRUE;
+  // El bucket no admite ACL (BucketOwnerEnforced): todo se sube privado y la lectura pública de s3fs-public/
+  // la da la CDN (CloudFront con OAC en dev, Akamai Site Shield en qa/prod).
+  $settings['s3fs.upload_as_private'] = TRUE;
+  // El versionado del bucket es para recuperación, no para Drupal: s3fs no sincroniza versiones
+  // (evita pedir s3:ListBucketVersions al rol de la tarea).
+  $config['s3fs.settings']['disable_version_sync'] = TRUE;
   $settings['file_private_path'] = '/var/www/private';
   $config['s3fs.settings']['bucket'] = $media_bucket;
   $config['s3fs.settings']['region'] = $env('AWS_REGION', 'us-east-1');
