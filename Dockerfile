@@ -1,10 +1,28 @@
-# Imagen de Drupal. El pipeline 2 pasa la imagen base publicada por el pipeline 1 (PHP 8.3 + Apache, docroot web/).
-# Placeholder: responde /health y un diagnóstico de conectividad. Se reemplaza por el proyecto Drupal real
-# (drupal/recommended-project con composer install), que debe conservar GET /health -> 200.
+# Imagen de Drupal 11 (headless). El pipeline pasa la imagen base publicada por el pipeline 1
+# (PHP 8.3 + Apache + pdo_pgsql, docroot web/, Composer incluido). Debe conservar GET /health -> 200.
 ARG BASE_IMAGE
 FROM ${BASE_IMAGE}
 
+ENV PATH="/var/www/html/vendor/bin:${PATH}" \
+    COMPOSER_ALLOW_SUPERUSER=1 \
+    PGSSLMODE=require
+
+WORKDIR /var/www/html
+
+# Dependencias primero (capa reutilizable mientras composer.lock no cambie).
+COPY composer.json composer.lock ./
+RUN composer install --no-dev --no-interaction --no-progress --optimize-autoloader \
+    && composer clear-cache
+
+# Código propio: settings.php, salud, módulos y temas custom, configuración y scripts.
 COPY apache/portal-health.conf /etc/apache2/conf-enabled/portal-health.conf
-COPY --chown=www-data:www-data web/ /var/www/html/web/
+COPY web/ web/
+COPY config/ config/
+COPY scripts/ scripts/
+
+RUN mkdir -p web/sites/default/files \
+    && chown -R www-data:www-data web/sites/default/files \
+    && chmod 0444 web/sites/default/settings.php \
+    && chmod 0755 scripts/*.sh
 
 EXPOSE 80

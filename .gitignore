@@ -3,6 +3,19 @@
 .env
 .env.*
 github_token*
-vendor/
-web/core/
-web/modules/contrib/
+
+# Dependencias y archivos que genera composer install (se construyen en la imagen).
+/vendor/
+/web/*
+!/web/health.php
+!/web/modules/
+/web/modules/*
+!/web/modules/custom/
+!/web/themes/
+/web/themes/*
+!/web/themes/custom/
+!/web/sites/
+/web/sites/*
+!/web/sites/default/
+/web/sites/default/*
+!/web/sites/default/settings.php

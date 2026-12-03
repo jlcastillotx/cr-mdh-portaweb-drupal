@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Instala Drupal en la base de datos vacía. Es idempotente: si Drupal ya está instalado, no reinstala y solo
+# emite un enlace de acceso de un solo uso para el administrador.
+#
+# Se ejecuta como tarea única de ECS con la definición de tarea del servicio drupal (mismas variables y secretos):
+#   aws ecs run-task --cluster <prefijo>-cluster --task-definition <prefijo>-drupal --launch-type FARGATE \
+#     --network-configuration '...mismas subredes y grupo de seguridad que el servicio...' \
+#     --overrides '{"containerOverrides":[{"name":"drupal","command":["/var/www/html/scripts/instalar-drupal.sh"]}]}'
+#
+# La contraseña del administrador se genera aquí y no se muestra: se entra con el enlace de un solo uso
+# (vence en 24 h) y se cambia la contraseña en /user/<id>/edit.
+set -euo pipefail
+cd /var/www/html
+
+: "${DB_HOST:?Falta DB_HOST}" "${DB_NAME:?Falta DB_NAME}" "${DB_USER:?Falta DB_USER}" "${DB_PASSWORD:?Falta DB_PASSWORD}"
+: "${DRUPAL_HASH_SALT:?Falta DRUPAL_HASH_SALT}"
+
+echo "Extensión pg_trgm (requisito de Drupal 11 en PostgreSQL)..."
+PGPASSWORD="$DB_PASSWORD" psql \
+  "host=$DB_HOST port=${DB_PORT:-5432} dbname=$DB_NAME user=$DB_USER sslmode=${PGSSLMODE:-require}" \
+  -v ON_ERROR_STOP=1 -q -c 'CREATE EXTENSION IF NOT EXISTS pg_trgm;'
+
+if drush status --field=bootstrap 2>/dev/null | grep -q Successful; then
+  echo "Drupal ya está instalado: no se reinstala."
+else
+  echo "Instalando Drupal (perfil standard)..."
+  admin_pass="$(php -r 'echo bin2hex(random_bytes(24));')"
+  drush site:install standard --yes \
+    --site-name="${DRUPAL_SITE_NAME:-Portal Gobierno Nacional}" \
+    --site-mail="${DRUPAL_SITE_MAIL:-no-reply@example.com}" \
+    --account-name="${DRUPAL_ADMIN_USER:-admin}" \
+    --account-mail="${DRUPAL_ADMIN_MAIL:-admin@example.com}" \
+    --account-pass="$admin_pass" > /dev/null
+  unset admin_pass
+  echo "Habilitando módulos del portal headless (jsonapi, s3fs)..."
+  drush pm:install --yes jsonapi s3fs
+fi
+
+drush status --fields=drupal-version,db-driver,db-status,bootstrap
+
+uri="${DRUPAL_LOGIN_URI:-http://${DRUPAL_TRUSTED_HOSTS%%,*}:8081}"
+echo "Enlace de acceso de un solo uso para el administrador (vence en 24 h):"
+drush user:login --uri="$uri" --no-browser --name="${DRUPAL_ADMIN_USER:-admin}"
