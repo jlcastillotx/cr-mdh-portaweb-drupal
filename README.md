@@ -37,6 +37,8 @@ versionan: los instala `composer install` dentro de la imagen.
 | `scripts/instalar-drupal.sh` | Instalación inicial idempotente y enlace de acceso de un solo uso |
 | `scripts/contenido-inicial.php` | Contenido de ejemplo de la portada (Inicio, trámites, noticias, menús). `drush php:script scripts/contenido-inicial.php` |
 | `scripts/crear-admin.sh <usuario> <correo>` | Usuario con rol administrator y enlace de acceso de un solo uso |
+| `scripts/configurar-editorial.php` | Flujo Borrador → En revisión → Publicado, rol y cuenta de servicio `portal.editor` (contraseña `DRUPAL_WRITE_TOKEN`), portada de Drupal → `/user/login` |
+| `web/modules/custom/portal_editorial` | API de escritura para el portal de editores (`/api/editorial/...`, autenticación básica de la cuenta de servicio) |
 
 ## Instalación inicial en un entorno (una sola vez)
 

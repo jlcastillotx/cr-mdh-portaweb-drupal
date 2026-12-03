@@ -1,0 +1,9 @@
+name: 'Portal editorial'
+type: module
+description: 'API de escritura para el portal de editores (Next.js): borradores, flujo de aprobación y publicación.'
+package: Portal
+core_version_requirement: ^11
+dependencies:
+  - drupal:node
+  - drupal:content_moderation
+  - drupal:basic_auth

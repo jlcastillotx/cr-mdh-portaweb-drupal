@@ -32,6 +32,10 @@ $crear_nodo = static function (string $tipo, string $titulo, array $campos = [])
     return reset($existentes);
   }
   $nodo = Node::create(['type' => $tipo, 'title' => $titulo, 'uid' => 1, 'status' => 1] + $campos);
+  if ($nodo->hasField('moderation_state')) {
+    // Con el flujo editorial activo, el contenido inicial nace publicado.
+    $nodo->set('moderation_state', 'published');
+  }
   $nodo->save();
   echo "  creado $tipo: $titulo\n";
   return $nodo;

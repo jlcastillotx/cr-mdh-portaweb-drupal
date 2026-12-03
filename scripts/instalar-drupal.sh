@@ -57,6 +57,18 @@ done
 if ! drush pm:list --status=enabled --field=name 2>/dev/null | grep -qx jsonapi_menu_items; then
   drush pm:install --yes jsonapi_menu_items
 fi
+# Flujo editorial y API del portal de editores (cuenta de servicio con DRUPAL_WRITE_TOKEN).
+if ! drush config:get workflows.workflow.editorial id > /dev/null 2>&1; then
+  echo "Aplicando la recipe editorial_workflow..."
+  drush recipe:apply /var/www/html/web/core/recipes/editorial_workflow
+fi
+for m in basic_auth portal_editorial; do
+  if ! drush pm:list --status=enabled --field=name 2>/dev/null | grep -qx "$m"; then
+    drush pm:install --yes "$m"
+  fi
+done
+drush php:script /var/www/html/scripts/configurar-editorial.php
+
 echo "s3fs: validando el bucket y refrescando la caché de metadatos..."
 drush s3fs:refresh-cache
 drush cache:rebuild

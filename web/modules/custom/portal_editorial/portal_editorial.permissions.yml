@@ -1,0 +1,4 @@
+use portal editorial api:
+  title: 'Usar la API del portal de editores'
+  description: 'Solo para la cuenta de servicio del portal de editores (Next.js).'
+  restrict access: true

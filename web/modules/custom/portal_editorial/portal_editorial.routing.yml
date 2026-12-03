@@ -1,0 +1,57 @@
+# API del portal de editores. Solo autenticación básica (cuenta de servicio) y solo por el listener 8081 del ALB
+# interno (el 8080 público solo deja pasar GET/HEAD y estas rutas exigen el permiso de la cuenta de servicio).
+portal_editorial.pendientes:
+  path: '/api/editorial/pendientes'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\EditorialController::pendientes'
+  methods: [GET]
+  requirements:
+    _permission: 'use portal editorial api'
+    _format: json
+  options:
+    _auth: ['basic_auth']
+
+portal_editorial.ver:
+  path: '/api/editorial/nodo/{node}'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\EditorialController::ver'
+  methods: [GET]
+  requirements:
+    _permission: 'use portal editorial api'
+    _format: json
+    node: \d+
+  options:
+    _auth: ['basic_auth']
+    parameters:
+      node:
+        type: entity:node
+
+portal_editorial.guardar:
+  path: '/api/editorial/nodo/{node}'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\EditorialController::guardar'
+  methods: [POST]
+  requirements:
+    _permission: 'use portal editorial api'
+    _format: json
+    node: \d+
+  options:
+    _auth: ['basic_auth']
+    parameters:
+      node:
+        type: entity:node
+
+portal_editorial.transicion:
+  path: '/api/editorial/nodo/{node}/transicion'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\EditorialController::transicion'
+  methods: [POST]
+  requirements:
+    _permission: 'use portal editorial api'
+    _format: json
+    node: \d+
+  options:
+    _auth: ['basic_auth']
+    parameters:
+      node:
+        type: entity:node
