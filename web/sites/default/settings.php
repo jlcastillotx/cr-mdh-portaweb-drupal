@@ -47,13 +47,32 @@ $settings['file_scan_ignore_directories'] = ['node_modules', 'bower_components']
 $settings['entity_update_batch_size'] = 50;
 $settings['entity_update_backup'] = TRUE;
 
-// s3fs: bucket de media del IaC. Credenciales del rol de la tarea ECS (cadena por defecto del SDK de AWS).
-// Carpetas s3fs-public/ y s3fs-private/ (las crea el IaC). Todavía no reemplaza public:// (ver README).
-$config['s3fs.settings']['bucket'] = $env('MEDIA_BUCKET', '');
-$config['s3fs.settings']['region'] = $env('AWS_REGION', 'us-east-1');
-$config['s3fs.settings']['use_https'] = TRUE;
-$config['s3fs.settings']['public_folder'] = 's3fs-public';
-$config['s3fs.settings']['private_folder'] = 's3fs-private';
+// Sin salida general a Internet (la red solo permite AWS): las llamadas HTTP salientes fallan rápido en lugar de
+// colgar la petición hasta el timeout del ALB (504).
+$settings['http_client_config']['timeout'] = 5;
+$settings['http_client_config']['connect_timeout'] = 3;
+
+// Cron fuera de las peticiones de usuario: automated_cron desactivado (se ejecuta con drush cron programado).
+$config['automated_cron.settings']['interval'] = 0;
+
+// s3fs: public:// y private:// en el bucket de media del IaC (carpetas s3fs-public/ y s3fs-private/).
+// Credenciales: rol de la tarea ECS (cadena por defecto del SDK de AWS). Los CSS/JS agregados siguen en
+// assets:// (disco local, se regeneran solos). Las URL públicas usan el dominio de la CDN, que sirve
+// /s3fs-public/* desde el bucket (CloudFront en dev, Akamai www en qa/prod).
+$media_bucket = $env('MEDIA_BUCKET', '');
+if ($media_bucket !== '') {
+  $settings['s3fs.use_s3_for_public'] = TRUE;
+  $settings['s3fs.use_s3_for_private'] = TRUE;
+  $settings['file_private_path'] = '/var/www/private';
+  $config['s3fs.settings']['bucket'] = $media_bucket;
+  $config['s3fs.settings']['region'] = $env('AWS_REGION', 'us-east-1');
+  $config['s3fs.settings']['use_https'] = TRUE;
+  $config['s3fs.settings']['public_folder'] = 's3fs-public';
+  $config['s3fs.settings']['private_folder'] = 's3fs-private';
+  $media_domain = $env('MEDIA_PUBLIC_DOMAIN', '');
+  $config['s3fs.settings']['use_cname'] = $media_domain !== '';
+  $config['s3fs.settings']['domain'] = $media_domain;
+}
 
 // Ajustes locales opcionales (no se versionan).
 if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {

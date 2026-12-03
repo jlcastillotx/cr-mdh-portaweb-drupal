@@ -55,9 +55,11 @@ Abrir el enlace desde la instancia de pruebas (puerto **8081** del ALB interno: 
 
 ## Pendientes conocidos
 
-- **public:// sigue en disco local del contenedor** (se pierde en cada despliegue). s3fs está instalado y apunta al
-  bucket de media, pero no reemplaza public:// todavía: falta servir `s3fs-public/` por CloudFront/Akamai (use_cname)
-  para que CSS, JS e imágenes no queden con URLs de un bucket privado.
+- **Cron**: `automated_cron` está desactivado (corría dentro de las peticiones y colgaba el sitio al consultar
+  drupal.org sin salida a Internet). Falta programar `drush cron` (tarea de ECS con EventBridge Scheduler).
+- **Archivos**: s3fs guarda public:// y private:// en el bucket de media (`s3fs-public/`, `s3fs-private/`). Las URL
+  públicas usan `MEDIA_PUBLIC_DOMAIN` (CloudFront www en dev). Desde la instancia de pruebas esas imágenes no cargan
+  mientras el firewall de Networking bloquee `*.cloudfront.net`; para los visitantes sí.
 - Idioma español: requiere descargar traducciones de localize.drupal.org (salida a Internet por el firewall de
   Networking) o incluirlas en la imagen.
 

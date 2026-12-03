@@ -20,8 +20,8 @@ COPY web/ web/
 COPY config/ config/
 COPY scripts/ scripts/
 
-RUN mkdir -p web/sites/default/files \
-    && chown -R www-data:www-data web/sites/default/files \
+RUN mkdir -p web/sites/default/files /var/www/private \
+    && chown -R www-data:www-data web/sites/default/files /var/www/private config \
     && chmod 0444 web/sites/default/settings.php \
     && chmod 0755 scripts/*.sh
 

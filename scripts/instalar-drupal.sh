@@ -36,6 +36,18 @@ else
   drush pm:install --yes jsonapi s3fs
 fi
 
+# Ajustes idempotentes (también en instalaciones existentes).
+# Sin salida a Internet: fuera los módulos que consultan drupal.org en cada cron o página de administración.
+for m in announcements_feed update; do
+  if drush pm:list --status=enabled --field=name 2>/dev/null | grep -qx "$m"; then
+    echo "Desinstalando $m (consulta drupal.org)..."
+    drush pm:uninstall --yes "$m"
+  fi
+done
+echo "s3fs: validando el bucket y refrescando la caché de metadatos..."
+drush s3fs:refresh-cache
+drush cache:rebuild
+
 drush status --fields=drupal-version,db-driver,db-status,bootstrap
 
 uri="${DRUPAL_LOGIN_URI:-http://${DRUPAL_TRUSTED_HOSTS%%,*}:8081}"
