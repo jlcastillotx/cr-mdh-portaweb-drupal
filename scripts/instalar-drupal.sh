@@ -44,6 +44,19 @@ for m in announcements_feed update; do
     drush pm:uninstall --yes "$m"
   fi
 done
+# Tipos de contenido Página y Artículo: en Drupal 11.4 el perfil standard ya no los crea; vienen en recipes.
+for receta in page_content_type article_content_type; do
+  tipo="${receta%%_content_type}"
+  if ! drush config:get "node.type.$tipo" type > /dev/null 2>&1; then
+    echo "Aplicando la recipe $receta..."
+    drush recipe:apply "/var/www/html/web/core/recipes/$receta"
+  fi
+done
+
+# Menús por JSON:API para Next.js (/jsonapi/menu_items/<menú>).
+if ! drush pm:list --status=enabled --field=name 2>/dev/null | grep -qx jsonapi_menu_items; then
+  drush pm:install --yes jsonapi_menu_items
+fi
 echo "s3fs: validando el bucket y refrescando la caché de metadatos..."
 drush s3fs:refresh-cache
 drush cache:rebuild

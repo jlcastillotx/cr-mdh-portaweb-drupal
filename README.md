@@ -35,11 +35,14 @@ versionan: los instala `composer install` dentro de la imagen.
 | `config/sync/` | Configuración exportada (`drush config:export`) |
 | `web/health.php` + `apache/portal-health.conf` | `GET /health` sin cargar Drupal (salud del target group) |
 | `scripts/instalar-drupal.sh` | Instalación inicial idempotente y enlace de acceso de un solo uso |
+| `scripts/contenido-inicial.php` | Contenido de ejemplo de la portada (Inicio, trámites, noticias, menús). `drush php:script scripts/contenido-inicial.php` |
+| `scripts/crear-admin.sh <usuario> <correo>` | Usuario con rol administrator y enlace de acceso de un solo uso |
 
 ## Instalación inicial en un entorno (una sola vez)
 
 Se ejecuta como tarea única de ECS con la definición de tarea del servicio `drupal` (mismas variables y secretos):
-crea la extensión `pg_trgm`, instala el perfil `standard`, habilita `jsonapi` y `s3fs`, y muestra en el log un
+crea la extensión `pg_trgm`, instala el perfil `standard`, aplica las recipes de Página y Artículo (Drupal 11.4 ya no
+las crea con el perfil), habilita `jsonapi`, `jsonapi_menu_items` y `s3fs`, y muestra en el log un
 **enlace de acceso de un solo uso** (vence en 24 h). La contraseña del administrador se genera y no se muestra:
 después de entrar con el enlace, cambiarla en *Mi cuenta → Editar*. Si Drupal ya está instalado, solo emite un
 enlace nuevo (sirve para recuperar el acceso).
