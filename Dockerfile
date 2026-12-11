@@ -12,7 +12,12 @@ WORKDIR /var/www/html
 # Dependencias primero (capa reutilizable mientras composer.lock no cambie).
 COPY composer.json composer.lock ./
 RUN composer install --no-dev --no-interaction --no-progress --optimize-autoloader \
-    && composer clear-cache
+    && composer clear-cache \
+    && rm -f web/core/yarn.lock web/core/package.json \
+    && find web vendor -path '*/tests/*' -name composer.lock -delete \
+    && find vendor -type d -name .scenarios.lock -prune -exec rm -rf {} +
+# Fuera de la imagen los manifiestos que no se ejecutan: el yarn.lock de las herramientas de compilación de core y los
+# composer.lock de pruebas (uno simula un sitio con "drupal/core 9.8.0"). Inspector los leía como paquetes instalados.
 
 # Código propio: settings.php, salud, módulos y temas custom, configuración y scripts.
 COPY apache/portal-health.conf /etc/apache2/conf-enabled/portal-health.conf
