@@ -14,7 +14,8 @@ COPY composer.json composer.lock ./
 RUN composer install --no-dev --no-interaction --no-progress --optimize-autoloader \
     && composer clear-cache \
     && rm -f web/core/yarn.lock web/core/package.json \
-    && find web vendor -path '*/tests/*' -name composer.lock -delete \
+    && rm -rf web/core/modules/package_manager/tests/fixtures \
+    && find web vendor -path '*/tests/*' \( -name composer.lock -o -name installed.json -o -name yarn.lock -o -name package-lock.json \) -delete \
     && find vendor -type d -name .scenarios.lock -prune -exec rm -rf {} +
 # Fuera de la imagen los manifiestos que no se ejecutan: el yarn.lock de las herramientas de compilación de core y los
 # composer.lock de pruebas (uno simula un sitio con "drupal/core 9.8.0"). Inspector los leía como paquetes instalados.
