@@ -1,0 +1,17 @@
+uuid: 372f4468-4326-4279-ab0f-910b62d34f02
+langcode: en
+status: true
+dependencies: {  }
+machineName: legal-links-menu
+name: 'Legal links menu'
+type: external
+required: {  }
+props:
+  menuName:
+    type: string
+    title: 'Menu name'
+    description: 'Machine name of the Drupal menu to render.'
+    examples:
+      - legal-links
+slots: {  }
+dataDependencies: {  }

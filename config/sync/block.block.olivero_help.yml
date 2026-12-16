@@ -1,4 +1,4 @@
-uuid: 00692ede-88b7-4da4-b022-e0acbb65d23b
+uuid: 0da75490-8089-4575-9d6b-de16cdf67a6f
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: help_block
 settings:
   id: help_block
-  label: Help
+  label: Ayuda
   label_display: '0'
   provider: help
 visibility: {  }

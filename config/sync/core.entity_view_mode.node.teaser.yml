@@ -1,4 +1,4 @@
-uuid: 297bf411-9d73-4785-b5eb-2a4c9184cf2a
+uuid: 1af7104e-0f63-43bd-b0e9-6d4d2ccde91e
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: KgGJDZFpMaz_8bTv6fN1bXS3Qi5LWmRJI9R53kEGsNQ
 id: node.teaser
-label: Teaser
+label: Resumen
 description: ''
 targetEntityType: node
 cache: true

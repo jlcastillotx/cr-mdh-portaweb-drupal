@@ -1,0 +1,40 @@
+uuid: 503e3c87-600c-4ecc-8452-2c7604d754a2
+langcode: en
+status: true
+dependencies: {  }
+machineName: image
+name: Image
+type: external
+required:
+  - image
+props:
+  image:
+    type: object
+    $ref: 'json-schema-definitions://canvas.module/image'
+    title: Image
+    examples:
+      -
+        src: 'https://placehold.co/800x600@2x.png?alternateWidths=https%3A%2F%2Fplacehold.co%2F%7Bwidth%7Dx%7Bheight%7D%402x.png'
+        alt: 'Example image placeholder'
+        width: 800
+        height: 600
+  width:
+    type: integer
+    title: 'Width (px)'
+  height:
+    type: integer
+    title: 'Height (px)'
+  widthTablet:
+    type: integer
+    title: 'Width, tablet (px)'
+  heightTablet:
+    type: integer
+    title: 'Height, tablet (px)'
+  widthDesktop:
+    type: integer
+    title: 'Width, desktop (px)'
+  heightDesktop:
+    type: integer
+    title: 'Height, desktop (px)'
+slots: {  }
+dataDependencies: {  }

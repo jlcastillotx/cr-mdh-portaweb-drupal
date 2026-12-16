@@ -1,0 +1,18 @@
+uuid: df2cdec6-a867-42bd-ad7d-14a89ce6efc9
+langcode: en
+status: true
+dependencies: {  }
+machineName: footer-column
+name: 'Footer Column'
+type: external
+required: {  }
+props:
+  showBackToTop:
+    type: boolean
+    title: 'Show Back To Top'
+    examples:
+      - false
+slots:
+  content:
+    title: Content
+dataDependencies: {  }

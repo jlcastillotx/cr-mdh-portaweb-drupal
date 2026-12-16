@@ -1,0 +1,19 @@
+uuid: be51d41e-546f-4576-9176-711075fbd55c
+langcode: en
+status: true
+dependencies: {  }
+machineName: header
+name: Header
+type: external
+required: {  }
+props: {  }
+slots:
+  logo:
+    title: Logo
+  menu:
+    title: Menu
+  search:
+    title: Search
+  social:
+    title: Social
+dataDependencies: {  }

@@ -1,0 +1,27 @@
+uuid: 2533725a-7af5-4576-b3c7-a2de75d2fe13
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: 9u5dynaLio4ziHZf5rWGxUPpcwTkB7J7YY8cpLaZbbU
+id: canvas_asset_library
+name: 'canvas:asset_library'
+description: 'Drupal Canvas: Full access to asset libraries'
+grant_types:
+  client_credentials:
+    status: true
+    description: 'Client credentials access for asset libraries'
+  authorization_code:
+    status: true
+    description: 'Authorization code access for asset libraries'
+  refresh_token:
+    status: true
+    description: 'Refresh token access for asset libraries'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'administer code components'

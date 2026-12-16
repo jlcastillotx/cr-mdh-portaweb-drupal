@@ -1,0 +1,30 @@
+uuid: baf9fa89-f239-49d2-bdb5-164fd7a90777
+langcode: en
+status: true
+dependencies: {  }
+machineName: footer-link-group
+name: 'Footer Link Group'
+type: external
+required:
+  - title
+props:
+  title:
+    type: string
+    title: Title
+    examples:
+      - 'Enlaces directos'
+  linkColumns:
+    type: integer
+    enum:
+      - 1
+      - 2
+    'meta:enum':
+      1: '1'
+      2: '2'
+    title: 'Link Columns'
+    examples:
+      - 1
+slots:
+  items:
+    title: Items
+dataDependencies: {  }

@@ -1,0 +1,30 @@
+uuid: abcbd544-0698-486b-b86c-c064665d874c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.servicios_e_informacion.field_icon_image
+    - node.type.servicios_e_informacion
+  module:
+    - user
+id: node.servicios_e_informacion.default
+targetEntityType: node
+bundle: servicios_e_informacion
+mode: default
+content:
+  field_icon_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

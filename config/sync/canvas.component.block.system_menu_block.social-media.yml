@@ -1,0 +1,27 @@
+uuid: 810a1e6d-51b7-49e5-bb03-be6ebdce741a
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.social-media
+  module:
+    - system
+active_version: 6cac1874e57bff88
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:social-media'
+        label: 'Redes Sociales'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Redes Sociales'
+id: block.system_menu_block.social-media
+provider: system
+source: block
+source_local_id: 'system_menu_block:social-media'

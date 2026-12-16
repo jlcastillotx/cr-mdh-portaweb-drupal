@@ -1,4 +1,4 @@
-uuid: c593ac79-b2b9-4dc8-9612-aa6e29ee0475
+uuid: a04927bf-ffd6-4eb3-bece-98044a610eaf
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: t43OqwzP3CTbcAagSsWKNy6KwMm_zShXo3c4-So6rQg
 id: node_delete_action
-label: 'Delete content'
+label: 'Eliminar contenido'
 type: node
 plugin: 'entity:delete_action:node'
 configuration: {  }

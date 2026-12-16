@@ -1,0 +1,30 @@
+uuid: f517b87c-74d5-4406-b59f-881dfe5af31e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.subsites.field_icon
+    - node.type.subsites
+  module:
+    - user
+id: node.subsites.default
+targetEntityType: node
+bundle: subsites
+mode: default
+content:
+  field_icon:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

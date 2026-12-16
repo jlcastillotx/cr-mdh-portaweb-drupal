@@ -1,0 +1,26 @@
+uuid: 15a02f9e-1f48-45e2-93a0-2ff647b1535f
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.procesos
+  module:
+    - views
+active_version: b4c61758565ad456
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:procesos-block_1'
+        label: 'Procesos: Block'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Procesos: Block'
+id: block.views_block.procesos-block_1
+provider: views
+source: block
+source_local_id: 'views_block:procesos-block_1'

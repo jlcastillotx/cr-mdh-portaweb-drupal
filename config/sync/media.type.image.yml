@@ -1,0 +1,16 @@
+uuid: 6bc64759-74f1-448e-8ff9-ce410f4eefc3
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: VWUWqwszm5ZaqT3frIPWjyyVmvmWnWMFRphkVXCl8t0
+id: image
+label: Imagen
+description: 'Archivo de imagen alojado localmente.'
+source: image
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_media_image
+field_map:
+  name: name

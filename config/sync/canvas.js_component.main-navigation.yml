@@ -1,0 +1,17 @@
+uuid: 2b951daf-e640-4a3c-9f58-0cfc589733b8
+langcode: en
+status: true
+dependencies: {  }
+machineName: main-navigation
+name: 'Main navigation'
+type: external
+required: {  }
+props:
+  menuName:
+    type: string
+    title: 'Menu name'
+    description: 'Machine name of the Drupal menu to render.'
+    examples:
+      - main
+slots: {  }
+dataDependencies: {  }

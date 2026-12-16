@@ -1,0 +1,53 @@
+uuid: c75a4312-f594-4ff7-a1a5-2a980b6718eb
+langcode: en
+status: true
+dependencies: {  }
+machineName: views-icon-grid
+name: 'Views icon grid'
+type: external
+required:
+  - viewName
+  - displayId
+props:
+  heading:
+    type: string
+    title: Heading
+    examples:
+      - 'Más Servicios e Información'
+  viewName:
+    type: string
+    title: 'View name'
+    description: 'Machine name of the Drupal view that provides the items.'
+    examples:
+      - servicios_e_informacion
+  displayId:
+    type: string
+    title: 'Display ID'
+    description: 'Machine name of the Views block display (for example block_1).'
+    examples:
+      - block_1
+  titleField:
+    type: string
+    title: 'Title field'
+    examples:
+      - title
+  linkField:
+    type: string
+    title: 'Link field'
+    description: 'Field used as the item link. Node path aliases are used when the field is "path".'
+    examples:
+      - path
+  iconField:
+    type: string
+    title: 'Icon field'
+    description: 'Media reference field that holds the SVG icon.'
+    examples:
+      - field_icon_image
+  mediaFileField:
+    type: string
+    title: 'Media file field'
+    description: 'Field of the media entity that holds the file (field_media_image or field_media_file).'
+    examples:
+      - field_media_image
+slots: {  }
+dataDependencies: {  }

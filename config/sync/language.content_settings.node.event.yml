@@ -1,0 +1,11 @@
+uuid: 29cb2890-8b25-4926-972a-ad36393406e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.event
+id: node.event
+target_entity_type_id: node
+target_bundle: event
+default_langcode: site_default
+language_alterable: false

@@ -1,4 +1,4 @@
-uuid: f1aaa2cf-5b40-415c-8491-923e041fa54e
+uuid: 15177216-4d20-423d-b8d5-eb86c286c2d4
 langcode: en
 status: true
 dependencies:
@@ -21,4 +21,5 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
-hidden: {  }
+hidden:
+  langcode: true

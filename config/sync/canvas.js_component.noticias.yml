@@ -1,0 +1,40 @@
+uuid: 24f16370-7ce3-45cf-94ab-1025f1a5ad19
+langcode: en
+status: true
+dependencies: {  }
+machineName: noticias
+name: Noticias
+type: external
+required:
+  - viewName
+props:
+  heading:
+    type: string
+    title: Heading
+    examples:
+      - Noticias
+  viewName:
+    type: string
+    title: 'View name'
+    description: 'Machine name of the Drupal view that provides the news.'
+    examples:
+      - noticias
+  listDisplayId:
+    type: string
+    title: 'List display ID'
+    description: 'Views block display shown as the list on the left.'
+    examples:
+      - block_1
+  cardsDisplayId:
+    type: string
+    title: 'Cards display ID'
+    description: 'Views attachment display shown as cards in the center and right.'
+    examples:
+      - attachment_1
+  cardLinkLabel:
+    type: string
+    title: 'Card link label'
+    examples:
+      - 'Ver más'
+slots: {  }
+dataDependencies: {  }

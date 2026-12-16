@@ -1,4 +1,4 @@
-uuid: eb5362b8-1561-4b67-bde2-41f042c61204
+uuid: 9e41b0af-ce8a-4686-973e-5302a40b4401
 langcode: en
 status: true
 dependencies:
@@ -8,6 +8,6 @@ dependencies:
 _core:
   default_config_hash: nqVwm91Uyib_rvFaNPF1MdYqHlmZ38w5rsOVVy4uWDw
 id: content
-label: Content
+label: Contenido
 description: 'Content task links'
 locked: true

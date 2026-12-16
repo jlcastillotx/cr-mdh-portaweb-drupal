@@ -1,4 +1,4 @@
-uuid: 79146e5d-5b89-43be-a547-381da79e1005
+uuid: dec5e041-491f-42f6-8238-544cfa1b7b5e
 langcode: en
 status: true
 dependencies:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_tasks_block
 settings:
   id: local_tasks_block
-  label: 'Primary tabs'
+  label: 'Solapas principales'
   label_display: '0'
   provider: core
   primary: true

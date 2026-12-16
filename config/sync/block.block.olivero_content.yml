@@ -1,4 +1,4 @@
-uuid: b3a8c35b-68c4-4375-bffc-c78db0904d1d
+uuid: b12b8026-692d-43fb-812c-9dc02e6f7d93
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_main_block
 settings:
   id: system_main_block
-  label: 'Main page content'
+  label: 'Contenido principal de la página'
   label_display: '0'
   provider: system
 visibility: {  }

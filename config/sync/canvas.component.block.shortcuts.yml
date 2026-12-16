@@ -1,0 +1,22 @@
+uuid: a3a7902b-88de-48f0-b805-3edd7654375e
+langcode: en
+status: false
+dependencies:
+  module:
+    - shortcut
+active_version: e6aac936ef432626
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: shortcuts
+        label: Atajos
+        label_display: '0'
+        provider: shortcut
+    fallback_metadata:
+      slot_definitions: null
+label: Atajos
+id: block.shortcuts
+provider: shortcut
+source: block
+source_local_id: shortcuts

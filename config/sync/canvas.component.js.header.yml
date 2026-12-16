@@ -1,0 +1,35 @@
+uuid: 094cc307-e965-4fc2-bfe2-025c0d841b06
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.header
+active_version: 69bbf3f1c8468208
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {  }
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: Logo
+        menu:
+          title: Menu
+        search:
+          title: Search
+        social:
+          title: Social
+  a0bd0a042fadc8b2:
+    settings:
+      prop_field_definitions: {  }
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: Logo
+        menu:
+          title: Menu
+label: Header
+id: js.header
+provider: null
+source: js
+source_local_id: header

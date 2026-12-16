@@ -1,0 +1,105 @@
+uuid: e0e63719-e0d4-40bc-97a7-7a7176ba50d6
+langcode: en
+status: true
+dependencies: {  }
+machineName: hero-slide
+name: 'Hero slide'
+type: external
+required:
+  - image
+  - contentAlignment
+props:
+  image:
+    type: object
+    $ref: 'json-schema-definitions://canvas.module/image'
+    title: Image
+    examples:
+      -
+        src: 'https://placehold.co/1920x600@2x.png'
+        alt: 'Example image placeholder'
+        width: 1920
+        height: 600
+  contentAlignment:
+    type: string
+    enum:
+      - left
+      - center
+      - right
+    'meta:enum':
+      left: Left
+      center: Center
+      right: Right
+    title: 'Content alignment'
+    description: 'Horizontal position of the content column over the image.'
+    examples:
+      - left
+  contentWidth:
+    type: string
+    enum:
+      - small
+      - medium
+      - large
+      - xlarge
+    'meta:enum':
+      small: Small
+      medium: Medium
+      large: Large
+      xlarge: 'Extra large'
+    title: 'Content width'
+    description: 'Maximum width of the content column. Use a narrower width when the text is hard to read over the image.'
+    examples:
+      - medium
+  contentVerticalAlignment:
+    type: string
+    enum:
+      - top
+      - center
+      - bottom
+    'meta:enum':
+      top: Top
+      center: Center
+      bottom: Bottom
+    title: 'Content vertical position'
+    description: 'Vertical position of the content column. Top leaves room above the bottom band of the artwork.'
+    examples:
+      - center
+  contentOffset:
+    type: string
+    enum:
+      - none
+      - small
+      - medium
+      - large
+      - xlarge
+    'meta:enum':
+      none: None
+      small: Small
+      medium: Medium
+      large: Large
+      xlarge: 'Extra large'
+    title: 'Content horizontal offset'
+    description: 'Moves the content away from the edge it is aligned to (desktop only). Ignored when centered.'
+    examples:
+      - none
+  contentScale:
+    type: string
+    enum:
+      - '75'
+      - '90'
+      - '100'
+      - '110'
+      - '125'
+    'meta:enum':
+      75: 75%
+      90: 90%
+      100: 100%
+      110: 110%
+      125: 125%
+    title: 'Content scale'
+    description: 'Scales all content (text, buttons) in percent. Use a smaller value if the text is too large for the space.'
+    examples:
+      - '100'
+slots:
+  content:
+    title: Content
+dataDependencies: {  }

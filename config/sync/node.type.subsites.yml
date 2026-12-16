@@ -1,0 +1,17 @@
+uuid: 188118ed-59f2-4907-85be-3d5de32ff020
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Sub sitios'
+type: subsites
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

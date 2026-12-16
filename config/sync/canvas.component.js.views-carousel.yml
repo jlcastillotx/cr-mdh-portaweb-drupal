@@ -1,0 +1,101 @@
+uuid: 6ee22aff-19d0-4985-b4c1-b0e0b33cd7c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.views-carousel
+active_version: 78df62caf6d9dd89
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: noticias
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        titleField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: title
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        linkField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: path
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        imageField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_icono
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        visibleItems:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: number
+          default_value:
+            -
+              value: 6
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Accesos rápidos'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Views carousel'
+id: js.views-carousel
+provider: null
+source: js
+source_local_id: views-carousel

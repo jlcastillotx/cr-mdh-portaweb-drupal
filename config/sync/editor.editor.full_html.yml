@@ -1,4 +1,4 @@
-uuid: 68a1a1d0-ef8c-47d7-bc31-25f43dbc804a
+uuid: df3c0bc5-140f-41c5-bc64-6557a1e610f4
 langcode: en
 status: true
 dependencies:
@@ -38,7 +38,7 @@ settings:
     ckeditor5_codeBlock:
       languages:
         -
-          label: 'Plain text'
+          label: 'Texto sin formato'
           language: plaintext
         -
           label: C
@@ -53,7 +53,7 @@ settings:
           label: CSS
           language: css
         -
-          label: Diff
+          label: Diferencias
           language: diff
         -
           label: HTML

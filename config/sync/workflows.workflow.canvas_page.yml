@@ -1,0 +1,38 @@
+uuid: c4198a9c-1b2c-440e-b59e-f2e151cf08ca
+langcode: en
+status: true
+dependencies:
+  module:
+    - content_moderation
+id: canvas_page
+label: 'Canvas page'
+type: content_moderation
+type_settings:
+  states:
+    draft:
+      label: Draft
+      weight: 0
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 1
+      published: true
+      default_revision: true
+  transitions:
+    create_new_draft:
+      label: 'Create New Draft'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: Publish
+      from:
+        - draft
+        - published
+      to: published
+      weight: 1
+  entity_types: {  }
+  default_moderation_state: draft

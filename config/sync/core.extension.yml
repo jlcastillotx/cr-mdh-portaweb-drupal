@@ -1,14 +1,18 @@
 _core:
   default_config_hash: 4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E
 module:
+  authentication_user_mapping: 0
   automated_cron: 0
-  basic_auth: 0
   big_pipe: 0
   block: 0
   block_content: 0
   breakpoint: 0
+  canvas: 0
+  canvas_headless: 0
+  canvas_oauth: 0
   ckeditor5: 0
   config: 0
+  consumers: 0
   content_moderation: 0
   contextual: 0
   datetime: 0
@@ -24,30 +28,43 @@ module:
   jsonapi: 0
   jsonapi_menu_items: 0
   jsonapi_resources: 0
+  jsonapi_views: 0
+  language: 0
   layout_builder: 0
   layout_discovery: 0
   link: 0
+  locale: 0
+  media: 0
+  media_library: 0
+  menu_item_extras: 0
   menu_link_content: 0
   menu_ui: 0
   navigation: 0
+  nextjs_canvas_bridge: 0
   node: 0
   options: 0
   page_cache: 0
   path: 0
   path_alias: 0
   pgsql: 0
-  portal_editorial: 0
   s3fs: 0
   serialization: 0
+  shortcut: 0
+  simple_oauth: 0
+  simple_oauth_password_grant: 0
   system: 0
   taxonomy: 0
   text: 0
+  toolbar: 0
+  update: 0
   user: 0
   views_ui: 0
   workflows: 0
+  custom_elements: 10
   views: 10
   standard: 1000
 theme:
   olivero: 0
   claro: 0
+  canvas_stark: 0
 profile: standard

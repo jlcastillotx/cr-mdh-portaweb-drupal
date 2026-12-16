@@ -1,0 +1,24 @@
+uuid: 8631322b-ba37-4f45-8d19-c2c993d7d1e8
+langcode: en
+status: true
+dependencies: {  }
+machineName: footer-link
+name: 'Footer Link'
+type: external
+required:
+  - label
+  - link
+props:
+  label:
+    type: string
+    title: Label
+    examples:
+      - 'Enlace 1'
+  link:
+    type: string
+    format: uri-reference
+    title: Link
+    examples:
+      - /enlace-1
+slots: {  }
+dataDependencies: {  }

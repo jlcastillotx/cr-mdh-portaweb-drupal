@@ -1,4 +1,4 @@
-uuid: 99066a94-3076-4d43-889a-592583c601ee
+uuid: a5f845ad-f5af-4d51-ac2d-04393554e3a9
 langcode: en
 status: true
 dependencies:
@@ -18,7 +18,7 @@ provider: null
 plugin: 'system_menu_block:main'
 settings:
   id: 'system_menu_block:main'
-  label: 'Main navigation'
+  label: 'Navegación principal'
   label_display: '0'
   provider: system
   level: 1

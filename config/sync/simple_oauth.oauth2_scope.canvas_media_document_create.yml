@@ -1,0 +1,27 @@
+uuid: 8452cda4-8c8e-47d3-93de-831a49ff0079
+langcode: en
+status: true
+dependencies:
+  enforced:
+    config:
+      - media.type.document
+    module:
+      - canvas_oauth
+id: canvas_media_document_create
+name: 'canvas:media:document:create'
+description: 'Drupal Canvas: Create Documento media'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'Authorization code access for creating Documento media'
+  refresh_token:
+    status: true
+    description: 'Refresh token access for creating Documento media'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for creating Documento media'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'create document media'

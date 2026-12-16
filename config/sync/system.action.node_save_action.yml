@@ -1,4 +1,4 @@
-uuid: ca27d9d0-2e29-4b2f-9e59-2e5094cf91e3
+uuid: 2e75b275-65e2-4700-a3b6-7199357e0540
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: LhdsoZPL_pFas2fjaAWue4zvrQ_tEVofLYtcNec-JGM
 id: node_save_action
-label: 'Save content'
+label: 'Guardar contenido'
 type: node
 plugin: 'entity:save_action:node'
 configuration: {  }

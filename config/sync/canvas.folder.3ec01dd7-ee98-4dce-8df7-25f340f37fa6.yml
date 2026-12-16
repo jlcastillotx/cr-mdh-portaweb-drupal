@@ -1,0 +1,33 @@
+uuid: 3ec01dd7-ee98-4dce-8df7-25f340f37fa6
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.views_block.content_recent-block_1
+    - canvas.component.block.views_block.eventos-block_1
+    - canvas.component.block.views_block.noticias-block_1
+    - canvas.component.block.views_block.procesos-block_1
+    - canvas.component.block.views_block.servicios_e_informacion-block_1
+    - canvas.component.block.views_block.sub_sitios-block_1
+    - canvas.component.block.views_block.who_s_online-who_s_online_block
+    - canvas.component.js.eventos
+    - canvas.component.js.noticias
+    - canvas.component.js.procesos
+    - canvas.component.js.views-carousel
+    - canvas.component.js.views-icon-grid
+name: 'Listas (Views)'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.content_recent-block_1
+  - block.views_block.eventos-block_1
+  - block.views_block.noticias-block_1
+  - block.views_block.procesos-block_1
+  - block.views_block.servicios_e_informacion-block_1
+  - block.views_block.sub_sitios-block_1
+  - block.views_block.who_s_online-who_s_online_block
+  - js.eventos
+  - js.noticias
+  - js.procesos
+  - js.views-carousel
+  - js.views-icon-grid

@@ -3,8 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - node.type.article
-    - node.type.page
+    - node.type.event
+    - node.type.new
+    - node.type.processes
+    - node.type.servicios_e_informacion
+    - node.type.subsites
   module:
     - content_moderation
 _core:
@@ -80,6 +83,9 @@ type_settings:
       weight: 5
   entity_types:
     node:
-      - article
-      - page
+      - event
+      - new
+      - processes
+      - servicios_e_informacion
+      - subsites
   default_moderation_state: draft

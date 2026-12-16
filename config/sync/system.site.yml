@@ -2,14 +2,13 @@ _core:
   default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
 langcode: en
 uuid: 931caf71-86d1-4cb9-8d81-37e80b8d790a
-name: 'Ministerio de Hacienda'
-mail: no-reply@example.com
-slogan: 'República de Costa Rica'
+name: 'Portal Ministerio de Hacienda'
+mail: nrojas@grupotx.com
+slogan: ''
 page:
   403: ''
   404: ''
-  front: /user/login
-admin_compact_mode: false
+  front: /node
 weight_select_max: 100
 default_langcode: en
 mail_notification: null

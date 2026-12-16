@@ -1,0 +1,22 @@
+uuid: 7e061c73-27f2-4ae7-a8e4-5b80a7e20204
+langcode: en
+status: false
+dependencies:
+  module:
+    - help
+active_version: cb8a5727dd90f50e
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: help_block
+        label: Ayuda
+        label_display: '0'
+        provider: help
+    fallback_metadata:
+      slot_definitions: null
+label: Ayuda
+id: block.help_block
+provider: help
+source: block
+source_local_id: help_block

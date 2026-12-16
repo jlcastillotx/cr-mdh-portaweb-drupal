@@ -1,0 +1,8 @@
+uuid: 8925958f-637a-4364-9780-f0cfc16e5fda
+langcode: en
+status: true
+dependencies: {  }
+id: social-media
+label: 'Redes Sociales'
+description: 'Provee la lista de links a redes sociales del ministerio'
+locked: false

@@ -1,4 +1,4 @@
-uuid: 6f0cf302-9b8b-4a14-8d3c-eb2cebe8ced5
+uuid: 54d3c922-64eb-49f8-b53c-0542d0a88821
 langcode: en
 status: true
 dependencies:
@@ -32,4 +32,5 @@ content:
       progress_indicator: throbber
       preview_image_style: thumbnail
     third_party_settings: {  }
-hidden: {  }
+hidden:
+  langcode: true

@@ -1,0 +1,16 @@
+uuid: dbcae4e9-e672-42ca-8087-98221c950411
+langcode: en
+status: true
+dependencies: {  }
+name: 'Dark blue'
+cssVariable: '--color-primary-dark-blue'
+value:
+  colorSpace: srgb
+  components:
+    - 0.00784313725490196
+    - 0.10196078431372549
+    - 0.3254901960784314
+  alpha: null
+  hex: '#021a53'
+displayFormat: hex
+weight: 0

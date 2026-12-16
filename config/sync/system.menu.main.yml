@@ -1,10 +1,10 @@
-uuid: 36df336d-6117-432f-bd87-1225801b0249
+uuid: 4d146098-33e0-4345-a455-7146a50e6e26
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
 id: main
-label: 'Main navigation'
-description: 'Site section links'
+label: 'Navegación principal'
+description: 'Enlaces de secciones del sitio'
 locked: true

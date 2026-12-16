@@ -1,0 +1,22 @@
+uuid: ad16c6d0-1c27-4360-9432-d8c1cafed3e8
+langcode: en
+status: false
+dependencies:
+  module:
+    - system
+active_version: e9e00b5bd91b7f68
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_clear_cache_block
+        label: 'Vaciar caché'
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: 'Vaciar caché'
+id: block.system_clear_cache_block
+provider: system
+source: block
+source_local_id: system_clear_cache_block

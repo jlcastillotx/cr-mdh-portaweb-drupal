@@ -1,4 +1,4 @@
-uuid: 859c78af-02ad-4587-8fa5-157ff1fe0db1
+uuid: 89485186-fff7-43c1-bbae-b132c134e992
 langcode: en
 status: false
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: QJ2aZ1xfVf59aq6Pz5X7fyUOa2HxuCoTwQ_RQjoulAU
 id: node.full
-label: 'Full content'
+label: 'Contenido completo'
 description: ''
 targetEntityType: node
 cache: true

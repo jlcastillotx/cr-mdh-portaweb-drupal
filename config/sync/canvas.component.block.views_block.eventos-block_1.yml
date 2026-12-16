@@ -1,0 +1,26 @@
+uuid: 5f94a515-525a-482f-9542-c4da9359314a
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.eventos
+  module:
+    - views
+active_version: ab004e939df74f01
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:eventos-block_1'
+        label: 'Eventos: Block'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Eventos: Block'
+id: block.views_block.eventos-block_1
+provider: views
+source: block
+source_local_id: 'views_block:eventos-block_1'

@@ -1,0 +1,19 @@
+uuid: d78a19b9-511c-43d8-be9a-0abc40d17997
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_icon
+    - node.type.subsites
+id: node.subsites.field_icon
+field_name: field_icon
+entity_type: node
+bundle: subsites
+label: Icono
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

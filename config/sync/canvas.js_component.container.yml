@@ -1,0 +1,44 @@
+uuid: 8c24ede8-462c-4307-ae25-f6e0ad243064
+langcode: en
+status: true
+dependencies: {  }
+machineName: container
+name: Container
+type: external
+required:
+  - width
+props:
+  width:
+    type: string
+    enum:
+      - narrow
+      - normal
+      - wide
+      - full
+    'meta:enum':
+      narrow: Narrow
+      normal: Normal
+      wide: Wide
+      full: 'Full width'
+    title: Width
+    examples:
+      - wide
+  verticalPadding:
+    type: string
+    enum:
+      - none
+      - small
+      - medium
+      - large
+    'meta:enum':
+      none: None
+      small: Small
+      medium: Medium
+      large: Large
+    title: 'Vertical padding'
+    examples:
+      - medium
+slots:
+  content:
+    title: Content
+dataDependencies: {  }

@@ -1,0 +1,60 @@
+uuid: 84d4a760-4c85-4596-914b-0ef97cc32495
+langcode: en
+status: true
+dependencies: {  }
+machineName: button
+name: Button
+type: external
+required:
+  - text
+props:
+  variant:
+    type: string
+    enum:
+      - solid
+      - outline_dark
+      - outline_light
+      - ghost_neutral
+      - ghost_light
+      - link
+      - link_underline
+      - link_dark
+      - link_light
+      - nav_link_dark
+      - brand_blue
+      - brand_navy
+      - brand_soft
+      - brand_gradient
+      - brand_gold
+      - brand_cta
+    'meta:enum':
+      solid: Solid
+      outline_dark: 'Outline Dark'
+      outline_light: 'Outline Light'
+      ghost_neutral: 'Ghost Neutral'
+      ghost_light: 'Ghost Light'
+      link: Link
+      link_underline: 'Link Underline'
+      link_dark: 'Link Dark'
+      link_light: 'Link Light'
+      nav_link_dark: 'Nav Link Dark'
+      brand_blue: 'Brand Blue'
+      brand_navy: 'Brand Navy'
+      brand_soft: 'Brand Soft'
+      brand_gradient: 'Brand Gradient'
+      brand_gold: 'Brand Gold'
+      brand_cta: 'Brand CTA'
+    title: Variant
+    examples:
+      - solid
+  text:
+    type: string
+    title: Text
+    examples:
+      - Button
+  link:
+    type: string
+    format: uri-reference
+    title: Link
+slots: {  }
+dataDependencies: {  }

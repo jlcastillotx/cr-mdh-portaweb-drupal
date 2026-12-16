@@ -1,0 +1,44 @@
+uuid: 8fefd374-2f3d-455e-b86d-877286010ae8
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.social-media-menu
+  module:
+    - options
+active_version: 7ffc4cdd855dc483
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        menuName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: social-media
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        theme:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: light
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Social media menu'
+id: js.social-media-menu
+provider: null
+source: js
+source_local_id: social-media-menu

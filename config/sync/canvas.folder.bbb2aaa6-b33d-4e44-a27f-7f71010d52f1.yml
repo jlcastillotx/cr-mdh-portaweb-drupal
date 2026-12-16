@@ -1,0 +1,15 @@
+uuid: bbb2aaa6-b33d-4e44-a27f-7f71010d52f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.sdc.navigation.message
+    - canvas.component.sdc.navigation.title
+    - canvas.component.sdc.olivero.teaser
+name: Otro(s)
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.navigation.message
+  - sdc.navigation.title
+  - sdc.olivero.teaser

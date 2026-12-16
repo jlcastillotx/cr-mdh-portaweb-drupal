@@ -1,4 +1,4 @@
-uuid: 2d2cd8c2-44bf-4547-9e00-36b9af905529
+uuid: 40e3efa6-e125-4a9f-8945-7c349f708b71
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_breadcrumb_block
 settings:
   id: system_breadcrumb_block
-  label: Breadcrumbs
+  label: 'Enlaces de ayuda a la navegación'
   label_display: '0'
   provider: system
 visibility: {  }

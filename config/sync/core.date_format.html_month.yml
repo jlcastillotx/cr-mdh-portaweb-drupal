@@ -1,10 +1,10 @@
-uuid: e3aa537c-940e-4d11-8ee8-d6e554d8abac
+uuid: b9aab33d-6b99-40b1-9bee-ec2fba5b723e
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: Z7KuCUwM_WdTNvLcoltuX3_8d-s-8FZkTN6KgNwF0eM
 id: html_month
-label: 'HTML Month'
+label: 'Mes HTML'
 locked: true
 pattern: Y-m

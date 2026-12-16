@@ -1,0 +1,8 @@
+uuid: 94ffdcc3-9f98-4a96-9572-d453577499c8
+langcode: en
+status: true
+dependencies: {  }
+id: legal-links
+label: 'Enlaces de legal'
+description: 'Lista enlaces a paginas como términos y condiciones o política de privacidad'
+locked: false

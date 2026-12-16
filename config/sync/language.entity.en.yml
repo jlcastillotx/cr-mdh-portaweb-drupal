@@ -1,0 +1,9 @@
+uuid: fec96c5e-b9f1-4afe-944f-78d4502203d3
+langcode: en
+status: true
+dependencies: {  }
+id: en
+label: English
+direction: ltr
+weight: 0
+locked: false

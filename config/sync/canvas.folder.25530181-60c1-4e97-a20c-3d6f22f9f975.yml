@@ -1,0 +1,11 @@
+uuid: 25530181-60c1-4e97-a20c-3d6f22f9f975
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.help_block
+name: Help
+configEntityTypeId: component
+weight: 0
+items:
+  - block.help_block

@@ -1,0 +1,24 @@
+uuid: b4dfcc60-3f67-4b8d-a5fa-82732593054b
+langcode: en
+status: true
+dependencies: {  }
+machineName: hero-carousel
+name: 'Hero carousel'
+type: external
+required: {  }
+props:
+  autoplaySeconds:
+    type: integer
+    title: 'Autoplay seconds'
+    description: 'Seconds between slides. Use 0 to turn autoplay off.'
+    examples:
+      - 8
+  ariaLabel:
+    type: string
+    title: 'Aria label'
+    examples:
+      - Destacados
+slots:
+  slides:
+    title: Slides
+dataDependencies: {  }

@@ -1,4 +1,4 @@
-uuid: d73fe817-ea10-4263-94eb-f43c18bad9c3
+uuid: 9eba945c-457b-4a27-8439-925bdf06278a
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_messages_block
 settings:
   id: system_messages_block
-  label: 'Status messages'
+  label: 'Mensajes de estado'
   label_display: '0'
   provider: system
 visibility: {  }

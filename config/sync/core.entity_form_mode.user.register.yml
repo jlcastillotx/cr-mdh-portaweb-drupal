@@ -1,4 +1,4 @@
-uuid: ce0f29d2-3dbc-4b73-85e4-b0a48791e2fb
+uuid: f9e1ec0f-f455-495e-9c56-be39ee1160fb
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: 1TFiplNN7Wmj_DtVLLLP-NLPYpZJdAswKY-vTrYgFyo
 id: user.register
-label: Register
+label: Registro
 description: null
 targetEntityType: user
 cache: true

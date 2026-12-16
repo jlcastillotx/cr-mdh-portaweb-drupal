@@ -1,0 +1,30 @@
+uuid: 127758a4-a122-4eb6-a59e-0986054214cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.legal-links-menu
+active_version: 74b4e5baa0e26f2a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        menuName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: legal-links
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Legal links menu'
+id: js.legal-links-menu
+provider: null
+source: js
+source_local_id: legal-links-menu

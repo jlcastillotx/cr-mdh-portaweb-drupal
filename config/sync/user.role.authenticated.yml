@@ -1,4 +1,4 @@
-uuid: 3d031302-91d5-4097-8657-8e90bc92f12a
+uuid: 4de39eab-91b3-4615-9b69-368e3b2d3352
 langcode: en
 status: true
 dependencies:
@@ -7,14 +7,16 @@ dependencies:
   module:
     - file
     - filter
+    - media
     - system
 _core:
   default_config_hash: wkW7P5A53YhGmsgamrmTbfwpZrqdnPYiJdoAZQtdmJg
 id: authenticated
-label: 'Authenticated user'
+label: 'Usuario autenticado'
 weight: 1
 is_admin: false
 permissions:
   - 'access content'
   - 'delete own files'
   - 'use text format basic_html'
+  - 'view media'

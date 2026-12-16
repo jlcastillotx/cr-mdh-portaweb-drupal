@@ -1,0 +1,27 @@
+uuid: 97605e09-e7c8-4ecb-ae85-f8c85d0e8238
+langcode: en
+status: true
+dependencies: {  }
+machineName: spacer
+name: Spacer
+type: external
+required:
+  - height
+props:
+  height:
+    type: string
+    enum:
+      - small
+      - medium
+      - large
+      - extra_large
+    'meta:enum':
+      small: Small
+      medium: Medium
+      large: Large
+      extra_large: 'Extra Large'
+    title: Height
+    examples:
+      - medium
+slots: {  }
+dataDependencies: {  }

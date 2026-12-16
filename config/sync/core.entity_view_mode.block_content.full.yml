@@ -1,4 +1,4 @@
-uuid: 46536581-5bac-49ac-82c8-3088982e105a
+uuid: cee37034-c953-4509-9ba7-0f5f084883e8
 langcode: en
 status: false
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: Q7yUUYeRLByl-MCGveKKF_KhAtNICLCMJuKWfugCvso
 id: block_content.full
-label: Full
+label: Completo
 description: ''
 targetEntityType: block_content
 cache: true

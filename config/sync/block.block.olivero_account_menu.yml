@@ -1,4 +1,4 @@
-uuid: 78988de9-2c82-4b47-b1e3-84558690f199
+uuid: 82ce6bfe-d707-47de-81a1-b600521b7ba4
 langcode: en
 status: true
 dependencies:
@@ -18,7 +18,7 @@ provider: null
 plugin: 'system_menu_block:account'
 settings:
   id: 'system_menu_block:account'
-  label: 'User account menu'
+  label: 'Menú de cuenta de usuario'
   label_display: '0'
   provider: system
   level: 1

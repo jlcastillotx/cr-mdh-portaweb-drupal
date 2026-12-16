@@ -1,0 +1,17 @@
+uuid: ba1a7253-b50f-4165-9baa-eef9d917a2fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - workflows.workflow.canvas_page_editorial
+  module:
+    - canvas
+    - content_moderation
+id: canvas_local_editor
+label: 'Local Next.js Canvas editor'
+weight: 4
+is_admin: false
+permissions:
+  - 'edit canvas_page'
+  - 'use canvas_page_editorial transition create_new_draft'
+  - 'use canvas_page_editorial transition publish'

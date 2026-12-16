@@ -19,3 +19,5 @@ github_token*
 !/web/sites/default/
 /web/sites/default/*
 !/web/sites/default/settings.php
+/.editorconfig
+/.gitattributes

@@ -1,0 +1,102 @@
+uuid: c3b71905-646d-4e9a-a249-ff3f2d582b98
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.views-icon-grid
+active_version: 64df5f7315dc944e
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Más Servicios e Información'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: servicios_e_informacion
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        titleField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: title
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        linkField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: path
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        iconField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_icon_image
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        mediaFileField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_media_image
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Views icon grid'
+id: js.views-icon-grid
+provider: null
+source: js
+source_local_id: views-icon-grid

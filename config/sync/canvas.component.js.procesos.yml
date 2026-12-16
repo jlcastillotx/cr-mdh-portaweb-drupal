@@ -1,0 +1,283 @@
+uuid: 9318e69d-d845-4c68-8784-52fba5f8e0af
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.procesos
+active_version: 9f9bfea9dea33cc5
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        defaultButtonLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Más información AQUÍ'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        autoplaySeconds:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: number
+          default_value:
+            -
+              value: 8
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: Logo
+  b1f9febbf3ef4e84:
+    settings:
+      prop_field_definitions:
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        iconField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_icon_image
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        buttonField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_button_text
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        introText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Invita a participar en el proceso de'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        defaultButtonLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Más información AQUÍ'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        autoplaySeconds:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: number
+          default_value:
+            -
+              value: 8
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: Logo
+  6f9efb612b6c7927:
+    settings:
+      prop_field_definitions:
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        iconField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_icon
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        buttonField:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: field_button_text
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        introText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Invita a participar en el proceso de'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        defaultButtonLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Más información AQUÍ'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        autoplaySeconds:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: number
+          default_value:
+            -
+              value: 8
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Procesos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        logo:
+          title: Logo
+label: Procesos
+id: js.procesos
+provider: null
+source: js
+source_local_id: procesos

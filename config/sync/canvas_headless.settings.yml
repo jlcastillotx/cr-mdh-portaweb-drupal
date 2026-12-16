@@ -1,0 +1,43 @@
+_core:
+  default_config_hash: FNSFqBlCXLC2Gewt2S3kEqKQy69i0YKkhhmPndKgo0M
+frontends:
+  -
+    url: 'http://localhost:3000'
+    components:
+      - js.accordion-item
+      - js.accordion
+      - js.blockquote
+      - js.button
+      - js.card_container
+      - js.card
+      - js.columns
+      - js.container
+      - js.divider
+      - js.eventos
+      - js.footer-column
+      - js.footer-link-group
+      - js.footer-link
+      - js.footer
+      - js.grid_container
+      - js.header
+      - js.heading
+      - js.hero-carousel
+      - js.hero-slide
+      - js.hero
+      - js.icon
+      - js.image
+      - js.legal-links-menu
+      - js.logo_card
+      - js.main-navigation
+      - js.noticias
+      - js.procesos
+      - js.search
+      - js.section
+      - js.social-media-menu
+      - js.spacer
+      - js.text
+      - js.two_column_text
+      - js.video
+      - js.views-carousel
+      - js.views-icon-grid
+assertion_expiration: 60

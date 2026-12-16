@@ -1,0 +1,29 @@
+uuid: f0f8e9d6-bc8c-463c-a30a-e402469be6f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.local_actions_block
+    - canvas.component.block.local_tasks_block
+    - canvas.component.block.page_title_block
+    - canvas.component.js.button
+    - canvas.component.js.footer
+    - canvas.component.js.footer-column
+    - canvas.component.js.footer-link
+    - canvas.component.js.footer-link-group
+    - canvas.component.js.header
+    - canvas.component.js.heading
+name: core
+configEntityTypeId: component
+weight: 0
+items:
+  - block.local_actions_block
+  - block.local_tasks_block
+  - block.page_title_block
+  - js.button
+  - js.footer
+  - js.footer-column
+  - js.footer-link
+  - js.footer-link-group
+  - js.header
+  - js.heading

@@ -1,0 +1,20 @@
+uuid: 7d3e60f4-68cb-4690-8354-995b879b4038
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: NsVkvD5RbJS6kL-3uUgn718RpXYxCy8_-mQoS9jUU1U
+id: remote_video
+label: 'Video remoto'
+description: 'Video alojado en un sitio externo (por ejemplo, YouTube o Vimeo).'
+source: 'oembed:video'
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_media_oembed_video
+  thumbnails_directory: 'public://oembed_thumbnails/[date:custom:Y-m]'
+  providers:
+    - YouTube
+    - Vimeo
+field_map:
+  title: name

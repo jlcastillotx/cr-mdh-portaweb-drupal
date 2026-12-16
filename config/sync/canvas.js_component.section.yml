@@ -1,0 +1,25 @@
+uuid: b8167da0-8a35-4a4e-a815-cd9155f9a349
+langcode: en
+status: true
+dependencies: {  }
+machineName: section
+name: Section
+type: external
+required:
+  - width
+props:
+  width:
+    type: string
+    enum:
+      - normal
+      - wide
+    'meta:enum':
+      normal: Normal
+      wide: Wide
+    title: Width
+    examples:
+      - normal
+slots:
+  content:
+    title: Content
+dataDependencies: {  }

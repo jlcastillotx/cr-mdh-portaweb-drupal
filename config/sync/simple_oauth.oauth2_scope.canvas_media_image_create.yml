@@ -1,0 +1,27 @@
+uuid: b7ca1b32-21c4-4236-9792-5bf3da85bc00
+langcode: en
+status: true
+dependencies:
+  enforced:
+    config:
+      - media.type.image
+    module:
+      - canvas_oauth
+id: canvas_media_image_create
+name: 'canvas:media:image:create'
+description: 'Drupal Canvas: Create Imagen media'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'Authorization code access for creating Imagen media'
+  refresh_token:
+    status: true
+    description: 'Refresh token access for creating Imagen media'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for creating Imagen media'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'create image media'

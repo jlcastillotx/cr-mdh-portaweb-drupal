@@ -1,0 +1,53 @@
+uuid: 269ecf66-ebb6-4216-960d-3d34c45815a3
+langcode: en
+status: true
+dependencies: {  }
+machineName: views-carousel
+name: 'Views carousel'
+type: external
+required:
+  - viewName
+  - displayId
+props:
+  viewName:
+    type: string
+    title: 'View name'
+    description: 'Machine name of the Drupal view that provides the items.'
+    examples:
+      - noticias
+  displayId:
+    type: string
+    title: 'Display ID'
+    description: 'Machine name of the Views block display (for example block_1).'
+    examples:
+      - block_1
+  titleField:
+    type: string
+    title: 'Title field'
+    description: 'Field of each view row used as the item label.'
+    examples:
+      - title
+  linkField:
+    type: string
+    title: 'Link field'
+    description: 'Field of each view row used as the item link. Node path aliases are used when the field is "path".'
+    examples:
+      - path
+  imageField:
+    type: string
+    title: 'Image field'
+    description: 'Optional field of each view row used as the item icon. It must resolve to an image URL.'
+    examples:
+      - field_icono
+  visibleItems:
+    type: integer
+    title: 'Visible items'
+    examples:
+      - 6
+  ariaLabel:
+    type: string
+    title: 'Aria label'
+    examples:
+      - 'Accesos rápidos'
+slots: {  }
+dataDependencies: {  }

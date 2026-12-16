@@ -1,0 +1,23 @@
+uuid: 66c0f478-e367-4bd0-9b1b-cd4a969940d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_button_text
+    - node.type.processes
+  module:
+    - link
+id: node.processes.field_button_text
+field_name: field_button_text
+entity_type: node
+bundle: processes
+label: 'Texto del botón'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

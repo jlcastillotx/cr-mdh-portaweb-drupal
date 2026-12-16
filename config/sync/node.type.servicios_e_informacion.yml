@@ -1,0 +1,17 @@
+uuid: 32d7cb25-36e4-4ff5-8f88-171fcd8e8911
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Servicios e Información'
+type: servicios_e_informacion
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

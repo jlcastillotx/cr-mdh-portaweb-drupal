@@ -1,4 +1,4 @@
-uuid: 7c765448-8983-42d3-9802-f617cba93b83
+uuid: 1976ea65-1aff-4530-a016-2184dc865728
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: sOb26JSy3fGpWkvR0WYN6_hMqj_6d1rvbvrkzp1yya0
 id: node_make_sticky_action
-label: 'Make content sticky'
+label: 'Fijar contenido'
 type: node
 plugin: node_make_sticky_action
 configuration: {  }

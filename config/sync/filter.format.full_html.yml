@@ -1,4 +1,4 @@
-uuid: a322ebfb-7763-49f3-b1fa-c226e69d7354
+uuid: d48b2751-5a69-428b-9fc5-bc5bc64a6a8d
 langcode: en
 status: true
 dependencies:
@@ -6,7 +6,7 @@ dependencies:
     - editor
 _core:
   default_config_hash: vpZysv3RHJjhYzq7O_q5q8mVlHdrSzKELmXyiX6RtV0
-name: 'Full HTML'
+name: 'HTML completo'
 format: full_html
 weight: 2
 filters:

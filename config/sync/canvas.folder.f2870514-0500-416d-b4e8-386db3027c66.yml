@@ -1,0 +1,23 @@
+uuid: f2870514-0500-416d-b4e8-386db3027c66
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.navigation_link
+    - canvas.component.block.navigation_shortcuts
+    - canvas.component.block.navigation_user
+    - canvas.component.js.legal-links-menu
+    - canvas.component.js.main-navigation
+    - canvas.component.js.search
+    - canvas.component.js.social-media-menu
+name: Navigation
+configEntityTypeId: component
+weight: 0
+items:
+  - block.navigation_link
+  - block.navigation_shortcuts
+  - block.navigation_user
+  - js.legal-links-menu
+  - js.main-navigation
+  - js.search
+  - js.social-media-menu

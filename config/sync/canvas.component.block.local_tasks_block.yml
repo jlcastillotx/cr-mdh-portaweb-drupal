@@ -1,0 +1,22 @@
+uuid: 0d7d6dd7-7a82-4381-bd45-a3fc949a4ef2
+langcode: en
+status: false
+dependencies: {  }
+active_version: 65c31c68b83994ee
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: local_tasks_block
+        label: Pestañas
+        label_display: '0'
+        provider: core
+        primary: true
+        secondary: true
+    fallback_metadata:
+      slot_definitions: null
+label: Pestañas
+id: block.local_tasks_block
+provider: core
+source: block
+source_local_id: local_tasks_block

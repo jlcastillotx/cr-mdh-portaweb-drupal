@@ -1,0 +1,14 @@
+uuid: 65e807f6-76ef-42b0-95f5-c2f4a9968545
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.canvas_local_editor
+  module:
+    - user
+id: user_remove_role_action.canvas_local_editor
+label: 'Elimina el rol Local Next.js Canvas editor al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: canvas_local_editor

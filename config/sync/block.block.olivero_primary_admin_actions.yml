@@ -1,4 +1,4 @@
-uuid: 35618985-f414-4a92-8aa7-3951b9ef5b09
+uuid: c2cd36d6-e421-484d-aaee-78c7ccf72cdd
 langcode: en
 status: true
 dependencies:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_actions_block
 settings:
   id: local_actions_block
-  label: 'Primary admin actions'
+  label: 'Acciones principales de administración'
   label_display: '0'
   provider: core
 visibility: {  }

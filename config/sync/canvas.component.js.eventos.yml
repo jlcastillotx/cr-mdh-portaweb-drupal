@@ -1,0 +1,78 @@
+uuid: 1585dd99-1c26-4ca1-b2c8-941d2aeba8eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.eventos
+active_version: d09168d159c4ce32
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: eventos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        displayId:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        virtualLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Charla virtual'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        inPersonLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Charla presencial'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Eventos
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: Eventos
+id: js.eventos
+provider: null
+source: js
+source_local_id: eventos

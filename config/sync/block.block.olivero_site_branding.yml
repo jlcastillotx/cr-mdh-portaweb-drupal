@@ -1,4 +1,4 @@
-uuid: 8e2e4d49-fc37-4a07-b846-978fed3090b5
+uuid: 582b943f-f7bb-4d3e-b0d6-a7a58bfb97a5
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_branding_block
 settings:
   id: system_branding_block
-  label: 'Site branding'
+  label: 'Marca del sitio'
   label_display: '0'
   provider: system
   use_site_logo: true

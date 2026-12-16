@@ -1,4 +1,4 @@
-uuid: 27c14a8a-16e0-479b-b265-a8034c72e713
+uuid: c2a05e29-9535-43db-ad0b-8f8ad96b08b0
 langcode: en
 status: true
 dependencies:
@@ -28,4 +28,6 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
+  langcode: true
   member_for: true

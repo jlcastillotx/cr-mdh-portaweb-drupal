@@ -1,0 +1,41 @@
+uuid: 62cf9e97-fd46-424e-a862-489cae80582d
+langcode: en
+status: true
+dependencies: {  }
+machineName: eventos
+name: Eventos
+type: external
+required:
+  - viewName
+props:
+  viewName:
+    type: string
+    title: 'View name'
+    description: 'Machine name of the Drupal view that provides the events.'
+    examples:
+      - eventos
+  displayId:
+    type: string
+    title: 'Display ID'
+    description: 'Machine name of the Views block display (for example block_1).'
+    examples:
+      - block_1
+  virtualLabel:
+    type: string
+    title: 'Virtual label'
+    description: 'Badge shown for events marked as virtual.'
+    examples:
+      - 'Charla virtual'
+  inPersonLabel:
+    type: string
+    title: 'In-person label'
+    description: 'Badge shown for events that are not virtual.'
+    examples:
+      - 'Charla presencial'
+  ariaLabel:
+    type: string
+    title: 'Aria label'
+    examples:
+      - Eventos
+slots: {  }
+dataDependencies: {  }

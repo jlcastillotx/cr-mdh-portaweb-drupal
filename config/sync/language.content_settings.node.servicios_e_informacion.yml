@@ -1,0 +1,11 @@
+uuid: d7151bb9-ab3f-4642-88f8-bb71628d857c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.servicios_e_informacion
+id: node.servicios_e_informacion
+target_entity_type_id: node
+target_bundle: servicios_e_informacion
+default_langcode: site_default
+language_alterable: false

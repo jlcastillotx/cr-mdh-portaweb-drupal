@@ -1,4 +1,4 @@
-uuid: 41ed37e0-0e4c-4d49-94e7-98b5a455c3f6
+uuid: efa00921-0f0e-4488-8a1a-bfd2b702fb88
 langcode: en
 status: true
 dependencies:
@@ -14,7 +14,7 @@ provider: null
 plugin: page_title_block
 settings:
   id: page_title_block
-  label: 'Page title'
+  label: 'Título de la página'
   label_display: '0'
   provider: core
 visibility: {  }

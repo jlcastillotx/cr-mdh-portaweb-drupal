@@ -4,6 +4,6 @@ definitions:
   standard__front_page:
     menu_name: main
     parent: ''
-    weight: 0
+    weight: -46
     expanded: false
     enabled: false

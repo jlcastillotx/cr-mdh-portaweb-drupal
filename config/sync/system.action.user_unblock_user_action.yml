@@ -1,4 +1,4 @@
-uuid: 8d28a473-f4ba-448e-881e-9a89d8aba871
+uuid: 69c1f4df-8eca-4cb6-8c80-624347db0f01
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: SPsUXsR3Rc8d1y3gewzaAKWa1ncea_ywXX3f7LTn7k0
 id: user_unblock_user_action
-label: 'Unblock the selected user(s)'
+label: 'Desbloquear al usuario o usuarios seleccionados'
 type: user
 plugin: user_unblock_user_action
 configuration: {  }

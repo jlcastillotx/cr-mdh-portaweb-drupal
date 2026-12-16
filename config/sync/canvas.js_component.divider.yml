@@ -1,0 +1,57 @@
+uuid: 1ee0e164-2121-4bdd-b670-ed9d831593d5
+langcode: en
+status: true
+dependencies: {  }
+machineName: divider
+name: Divider
+type: external
+required:
+  - color
+  - thickness
+props:
+  color:
+    type: string
+    enum:
+      - dark
+      - light
+      - black
+      - navy
+      - blue
+      - blueSoft
+      - white
+      - gold
+      - goldSoft
+      - gray
+      - orange
+      - orangeSoft
+    'meta:enum':
+      dark: Dark
+      light: Light
+      black: Black
+      navy: Navy
+      blue: Blue
+      blueSoft: 'Blue Soft'
+      white: White
+      gold: Gold
+      goldSoft: 'Gold Soft'
+      gray: Gray
+      orange: Orange
+      orangeSoft: 'Orange Soft'
+    title: Color
+    examples:
+      - gray
+  thickness:
+    type: string
+    enum:
+      - thin
+      - medium
+      - thick
+    'meta:enum':
+      thin: 'Thin (1px)'
+      medium: 'Medium (2px)'
+      thick: 'Thick (4px)'
+    title: Thickness
+    examples:
+      - thin
+slots: {  }
+dataDependencies: {  }

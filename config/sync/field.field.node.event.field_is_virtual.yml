@@ -1,0 +1,21 @@
+uuid: 65c4bda3-718c-415d-aa80-419aeb2e2764
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_is_virtual
+    - node.type.event
+id: node.event.field_is_virtual
+field_name: field_is_virtual
+entity_type: node
+bundle: event
+label: 'Es virtual'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

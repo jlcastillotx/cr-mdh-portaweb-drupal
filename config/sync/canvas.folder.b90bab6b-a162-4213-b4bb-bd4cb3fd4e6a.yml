@@ -1,0 +1,27 @@
+uuid: b90bab6b-a162-4213-b4bb-bd4cb3fd4e6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.js.card
+    - canvas.component.js.card_container
+    - canvas.component.js.columns
+    - canvas.component.js.container
+    - canvas.component.js.divider
+    - canvas.component.js.grid_container
+    - canvas.component.js.section
+    - canvas.component.js.spacer
+    - canvas.component.js.two_column_text
+name: Layout
+configEntityTypeId: component
+weight: 0
+items:
+  - js.card
+  - js.card_container
+  - js.columns
+  - js.container
+  - js.divider
+  - js.grid_container
+  - js.section
+  - js.spacer
+  - js.two_column_text

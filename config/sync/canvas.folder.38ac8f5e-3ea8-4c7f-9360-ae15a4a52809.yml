@@ -1,0 +1,31 @@
+uuid: 38ac8f5e-3ea8-4c7f-9360-ae15a4a52809
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.js.accordion
+    - canvas.component.js.accordion-item
+    - canvas.component.js.blockquote
+    - canvas.component.js.hero
+    - canvas.component.js.hero-carousel
+    - canvas.component.js.hero-slide
+    - canvas.component.js.icon
+    - canvas.component.js.image
+    - canvas.component.js.logo_card
+    - canvas.component.js.text
+    - canvas.component.js.video
+name: Generic
+configEntityTypeId: component
+weight: 0
+items:
+  - js.accordion
+  - js.accordion-item
+  - js.blockquote
+  - js.hero
+  - js.hero-carousel
+  - js.hero-slide
+  - js.icon
+  - js.image
+  - js.logo_card
+  - js.text
+  - js.video

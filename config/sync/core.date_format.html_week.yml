@@ -1,10 +1,10 @@
-uuid: 125313a9-b800-4900-92c2-2345785ad595
+uuid: 176f8a76-d202-476d-9a89-98eba41debc1
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: wKD4WsoV_wFgv2vgI4mcAAFSIzrye17ykzdwrnApkfY
 id: html_week
-label: 'HTML Week'
+label: 'Semana HTML'
 locked: true
 pattern: Y-\WW

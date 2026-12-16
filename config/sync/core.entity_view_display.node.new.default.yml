@@ -1,0 +1,30 @@
+uuid: b8f1bd78-4e0d-45f5-8a97-a8f57b0a9bad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.new.field_image
+    - node.type.new
+  module:
+    - user
+id: node.new.default
+targetEntityType: node
+bundle: new
+mode: default
+content:
+  field_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

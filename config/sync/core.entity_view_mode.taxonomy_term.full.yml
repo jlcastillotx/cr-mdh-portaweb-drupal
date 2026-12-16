@@ -1,4 +1,4 @@
-uuid: c09cb0ef-e48f-4132-b635-4135c368403b
+uuid: 36ba32c2-6200-4386-bc62-eb0ee8aff2de
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: iukUENpf8CFvjZbGGacKX_Ges0-lU9z6zvsd32P6kbo
 id: taxonomy_term.full
-label: 'Taxonomy term page'
+label: 'Página de términos de taxonomía'
 description: ''
 targetEntityType: taxonomy_term
 cache: true

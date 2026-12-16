@@ -1,0 +1,11 @@
+uuid: cbffcfed-d268-4894-8c74-bc4377993f8f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.subsites
+id: node.subsites
+target_entity_type_id: node
+target_bundle: subsites
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,31 @@
+uuid: a83d70d0-2ada-48d4-be25-ccb2a4839028
+langcode: en
+status: false
+dependencies:
+  module:
+    - shortcut
+active_version: 416a7cf1cb6d4104
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: navigation_shortcuts
+        label: 'Atajos de navegación'
+        label_display: '0'
+        provider: shortcut
+    fallback_metadata:
+      slot_definitions: null
+  d4444b779fd256cd:
+    settings:
+      default_settings:
+        id: navigation_shortcuts
+        label: 'Atajos de navegación'
+        label_display: '0'
+        provider: navigation
+    fallback_metadata:
+      slot_definitions: null
+label: 'Atajos de navegación'
+id: block.navigation_shortcuts
+provider: navigation
+source: block
+source_local_id: navigation_shortcuts

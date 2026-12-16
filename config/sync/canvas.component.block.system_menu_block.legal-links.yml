@@ -1,0 +1,27 @@
+uuid: a9596b23-5866-4688-8e5f-4adf29dd4f6e
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.legal-links
+  module:
+    - system
+active_version: b18cb91c2abae2f0
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:legal-links'
+        label: 'Enlaces de legal'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Enlaces de legal'
+id: block.system_menu_block.legal-links
+provider: system
+source: block
+source_local_id: 'system_menu_block:legal-links'

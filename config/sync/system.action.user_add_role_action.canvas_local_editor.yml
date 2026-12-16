@@ -1,0 +1,14 @@
+uuid: a3fcf887-cb37-4181-9bb4-51aeea15acd7
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.canvas_local_editor
+  module:
+    - user
+id: user_add_role_action.canvas_local_editor
+label: 'Añade el rol Local Next.js Canvas editor al(los) usuario(s) seleccionado(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: canvas_local_editor

@@ -1,0 +1,25 @@
+uuid: 051a7630-1fc3-47e1-8530-f07868c91637
+langcode: en
+status: false
+dependencies:
+  module:
+    - navigation
+active_version: d85b8428ba5956b3
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: navigation_link
+        label: Enlace
+        label_display: '0'
+        provider: navigation
+        title: ''
+        uri: ''
+        icon_class: ''
+    fallback_metadata:
+      slot_definitions: null
+label: Enlace
+id: block.navigation_link
+provider: navigation
+source: block
+source_local_id: navigation_link

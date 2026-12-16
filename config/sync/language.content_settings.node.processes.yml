@@ -1,0 +1,11 @@
+uuid: 2a6574ae-9b04-458e-98ba-18e7bdbd0665
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.processes
+id: node.processes
+target_entity_type_id: node
+target_bundle: processes
+default_langcode: site_default
+language_alterable: false

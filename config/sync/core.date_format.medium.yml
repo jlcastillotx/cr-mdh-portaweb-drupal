@@ -1,10 +1,10 @@
-uuid: c1c459f5-7b20-4171-8a53-399bfa5ec663
+uuid: 2f04ac12-d20f-4ee8-b5fd-7a8bde3a8fee
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: q7pDV2d9qFh1IVqvymOxUUYGSziZDeg961wURC0cSLs
 id: medium
-label: 'Default medium date'
+label: 'Fecha mediana por defecto'
 locked: false
 pattern: 'D, j M Y - H:i'

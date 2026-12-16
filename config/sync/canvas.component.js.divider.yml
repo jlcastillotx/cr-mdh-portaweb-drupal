@@ -1,0 +1,73 @@
+uuid: c30f6f09-3309-4d13-bc85-83c099953c0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.divider
+  module:
+    - options
+active_version: 2ff2eb4ee12428ed
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        color:
+          required: true
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: gray
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        thickness:
+          required: true
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: thin
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+  b111048ba33db445:
+    settings:
+      prop_field_definitions:
+        color:
+          required: true
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: gray
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+        thickness:
+          required: true
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: thin
+          expression: ℹ︎list_string␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: Divider
+id: js.divider
+provider: null
+source: js
+source_local_id: divider

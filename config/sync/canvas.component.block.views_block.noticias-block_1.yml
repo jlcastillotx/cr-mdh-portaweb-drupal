@@ -1,0 +1,26 @@
+uuid: e003bfe2-b3da-4d0c-816b-df6ecf46fb9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.noticias
+  module:
+    - views
+active_version: e118f1d62fb063ec
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:noticias-block_1'
+        label: 'Noticias: Block'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Noticias: Block'
+id: block.views_block.noticias-block_1
+provider: views
+source: block
+source_local_id: 'views_block:noticias-block_1'

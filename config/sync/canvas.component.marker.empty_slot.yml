@@ -1,0 +1,18 @@
+uuid: 1c6ee2ad-bcbb-424b-9720-e46213caa5e8
+langcode: en
+status: false
+dependencies:
+  enforced:
+    module:
+      - canvas
+active_version: 3b12c0b99a6caecc
+versioned_properties:
+  active:
+    settings: {  }
+    fallback_metadata:
+      slot_definitions: null
+label: 'Empty slot'
+id: marker.empty_slot
+provider: canvas
+source: marker
+source_local_id: empty_slot

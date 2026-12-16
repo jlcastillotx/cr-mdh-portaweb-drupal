@@ -1,4 +1,4 @@
-uuid: f4d009de-c86b-4888-a5b6-286cdad10f3e
+uuid: 7b36761d-f86a-44e6-b036-b68791096373
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: lDM9mvIGAu8Sw8rt-uCO4Sr7yX5VPrDPxYcawkbKd6k
 id: node_make_unsticky_action
-label: 'Make content unsticky'
+label: 'Des fijar el contenido'
 type: node
 plugin: node_make_unsticky_action
 configuration: {  }

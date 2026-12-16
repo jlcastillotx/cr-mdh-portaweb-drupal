@@ -1,0 +1,76 @@
+uuid: 8d009dfd-4eba-4bdb-9a68-621b50974a6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.main-navigation
+active_version: 7f16a655867c0a18
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        menuName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: main
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+  fcb1bb8d9f5ca9cb:
+    settings:
+      prop_field_definitions:
+        menuName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: main
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Principal
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+  7f16a655867c0a18:
+    settings:
+      prop_field_definitions:
+        menuName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: main
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Main navigation'
+id: js.main-navigation
+provider: null
+source: js
+source_local_id: main-navigation

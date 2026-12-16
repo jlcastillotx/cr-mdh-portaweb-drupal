@@ -1,0 +1,27 @@
+uuid: 19e4accb-b5b3-4549-a21d-f65d74f925d9
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - canvas_oauth
+_core:
+  default_config_hash: DlPr0l-mWBX7DZ2pz7tsZymDyhhMs8jonaIsa8x4t64
+id: canvas_page_delete
+name: 'canvas:page:delete'
+description: 'Drupal Canvas: Delete Pages'
+grant_types:
+  authorization_code:
+    status: true
+    description: 'Authorization code access for deleting Canvas Pages'
+  refresh_token:
+    status: true
+    description: 'Refresh token access for deleting Canvas Pages'
+  client_credentials:
+    status: true
+    description: 'Client credentials access for deleting Canvas Pages'
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'delete canvas_page'

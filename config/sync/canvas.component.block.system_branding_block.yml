@@ -1,0 +1,25 @@
+uuid: 2aaabeb8-883a-427a-b07b-94e7a9b0232d
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+active_version: 90de85a9420dc637
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_branding_block
+        label: 'Marca del sitio'
+        label_display: '0'
+        provider: system
+        use_site_logo: true
+        use_site_name: true
+        use_site_slogan: true
+    fallback_metadata:
+      slot_definitions: null
+label: 'Marca del sitio'
+id: block.system_branding_block
+provider: system
+source: block
+source_local_id: system_branding_block

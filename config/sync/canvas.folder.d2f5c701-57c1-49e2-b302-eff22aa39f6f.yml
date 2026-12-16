@@ -1,0 +1,11 @@
+uuid: d2f5c701-57c1-49e2-b302-eff22aa39f6f
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.user_login_block
+name: Formularios
+configEntityTypeId: component
+weight: 0
+items:
+  - block.user_login_block

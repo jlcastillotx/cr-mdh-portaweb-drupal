@@ -1,0 +1,17 @@
+uuid: 3bf9715e-0c77-41c4-a737-8968c8d474ea
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: CFoQldhFeh-h4E2rOcfB4xmHBjWqCkxbwqND3zpUnH0
+active_version: 3b12c0b99a6caecc
+versioned_properties:
+  active:
+    settings: {  }
+    fallback_metadata:
+      slot_definitions: null
+label: 'Contenido de página'
+id: marker.page_content
+provider: canvas
+source: marker
+source_local_id: page_content

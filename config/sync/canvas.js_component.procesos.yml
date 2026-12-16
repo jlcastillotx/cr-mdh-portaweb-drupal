@@ -1,0 +1,44 @@
+uuid: 2ac106ad-dabb-4c78-b4dd-60367cfb2345
+langcode: en
+status: true
+dependencies: {  }
+machineName: procesos
+name: Procesos
+type: external
+required:
+  - viewName
+  - displayId
+props:
+  viewName:
+    type: string
+    title: 'View name'
+    description: 'Machine name of the Drupal view that provides the processes.'
+    examples:
+      - procesos
+  displayId:
+    type: string
+    title: 'Display ID'
+    description: 'Machine name of the Views block display (for example block_1).'
+    examples:
+      - block_1
+  defaultButtonLabel:
+    type: string
+    title: 'Default button label'
+    description: 'Used when the link field has no title.'
+    examples:
+      - 'Más información AQUÍ'
+  autoplaySeconds:
+    type: integer
+    title: 'Autoplay seconds'
+    description: 'Seconds between slides. Use 0 to disable autoplay.'
+    examples:
+      - 8
+  ariaLabel:
+    type: string
+    title: 'Aria label'
+    examples:
+      - Procesos
+slots:
+  logo:
+    title: Logo
+dataDependencies: {  }

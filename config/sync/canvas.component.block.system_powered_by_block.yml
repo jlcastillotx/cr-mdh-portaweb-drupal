@@ -1,0 +1,22 @@
+uuid: fff4908a-f1d4-44be-a198-8835a64cd10b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+active_version: 6a46ff04d6e29065
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_powered_by_block
+        label: 'Funciona con Drupal'
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: 'Funciona con Drupal'
+id: block.system_powered_by_block
+provider: system
+source: block
+source_local_id: system_powered_by_block

@@ -1,0 +1,43 @@
+uuid: c16c018d-8850-4163-a4d0-236fa6493f88
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.hero-carousel
+active_version: 0351a1554f92ba5c
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        autoplaySeconds:
+          required: false
+          field_type: integer
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: number
+          default_value:
+            -
+              value: 8
+          expression: ℹ︎integer␟value
+          derived_schema_metadata: {  }
+        ariaLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Destacados
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions:
+        slides:
+          title: Slides
+label: 'Hero carousel'
+id: js.hero-carousel
+provider: null
+source: js
+source_local_id: hero-carousel

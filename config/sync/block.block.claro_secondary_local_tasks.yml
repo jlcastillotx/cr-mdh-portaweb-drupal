@@ -1,4 +1,4 @@
-uuid: b1e47d02-5259-46aa-8397-3954c372e150
+uuid: b3c4cc63-03d6-4db1-a81c-f1907368dd6e
 langcode: en
 status: true
 dependencies:
@@ -14,7 +14,7 @@ provider: null
 plugin: local_tasks_block
 settings:
   id: local_tasks_block
-  label: 'Secondary tabs'
+  label: 'Solapas secundarias'
   label_display: '0'
   provider: core
   primary: false

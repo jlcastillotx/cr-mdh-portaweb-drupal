@@ -1,0 +1,26 @@
+uuid: 53050e64-fe51-42ed-8267-d3f64ca5eca2
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.sub_sitios
+  module:
+    - views
+active_version: d0ccfc1bc43a493d
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:sub_sitios-block_1'
+        label: 'Sub sitios: Block'
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: 'Sub sitios: Block'
+id: block.views_block.sub_sitios-block_1
+provider: views
+source: block
+source_local_id: 'views_block:sub_sitios-block_1'

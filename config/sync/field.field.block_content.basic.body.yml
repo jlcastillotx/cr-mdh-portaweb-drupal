@@ -1,4 +1,4 @@
-uuid: 721f58ce-f48e-477e-911d-e1036ea073dc
+uuid: f61d7934-2caa-4162-8044-16e9c2fee6e8
 langcode: en
 status: true
 dependencies:
@@ -13,7 +13,7 @@ id: block_content.basic.body
 field_name: body
 entity_type: block_content
 bundle: basic
-label: Body
+label: Cuerpo
 description: ''
 required: false
 translatable: true

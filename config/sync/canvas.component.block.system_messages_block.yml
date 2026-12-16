@@ -1,0 +1,22 @@
+uuid: 6e8cd606-9a3a-4e9a-85f7-449287e11542
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+active_version: 77a17b5fd4fb7803
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: system_messages_block
+        label: Mensajes
+        label_display: '0'
+        provider: system
+    fallback_metadata:
+      slot_definitions: null
+label: Mensajes
+id: block.system_messages_block
+provider: system
+source: block
+source_local_id: system_messages_block

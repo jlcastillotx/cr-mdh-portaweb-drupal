@@ -1,4 +1,4 @@
-uuid: 5b280412-2676-4da2-8872-1a439ec97e9e
+uuid: e27f2861-f0a0-4be3-863d-119b87eba35e
 langcode: en
 status: true
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: DyypzTfThX10FFQw-399qPfEbLLyrhXgQrKPVsmAoJ4
 id: user_block_user_action
-label: 'Block the selected user(s)'
+label: 'Bloquear al usuario o usuarios seleccionados'
 type: user
 plugin: user_block_user_action
 configuration: {  }

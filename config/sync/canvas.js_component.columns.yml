@@ -1,0 +1,61 @@
+uuid: 310a20ac-6153-47bd-9360-d8148431deb0
+langcode: en
+status: true
+dependencies: {  }
+machineName: columns
+name: Columns
+type: external
+required:
+  - columns
+props:
+  columns:
+    type: string
+    enum:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+    'meta:enum':
+      1: '1 column'
+      2: '2 columns'
+      3: '3 columns'
+      4: '4 columns'
+    title: Columns
+    examples:
+      - '3'
+  gap:
+    type: string
+    enum:
+      - none
+      - small
+      - medium
+      - large
+      - extra_large
+    'meta:enum':
+      none: None
+      small: Small
+      medium: Medium
+      large: Large
+      extra_large: 'Extra Large'
+    title: Gap
+    examples:
+      - medium
+  verticalAlignment:
+    type: string
+    enum:
+      - stretch
+      - start
+      - center
+      - end
+    'meta:enum':
+      stretch: Stretch
+      start: Top
+      center: Center
+      end: Bottom
+    title: 'Vertical alignment'
+    examples:
+      - stretch
+slots:
+  content:
+    title: Content
+dataDependencies: {  }

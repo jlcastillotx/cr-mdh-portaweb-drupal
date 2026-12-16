@@ -1,0 +1,78 @@
+uuid: c51f79e8-363e-4e3d-a153-3f5237c2cb41
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.noticias
+active_version: 8771d61119af782f
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Noticias
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        viewName:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: noticias
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        listDisplayId:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: block_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        cardsDisplayId:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: attachment_1
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        cardLinkLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Ver más'
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: Noticias
+id: js.noticias
+provider: null
+source: js
+source_local_id: noticias

@@ -1,0 +1,54 @@
+uuid: 2e828db1-f04a-420b-9144-94cd96fa3d7e
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - canvas
+_core:
+  default_config_hash: 0jybTkVJanZ1dzDEISt8KuVGlp4LQE3Mho6mOlS9VL0
+id: global
+label: 'Global brand kit'
+fonts:
+  -
+    id: 28b776ff-061a-4f95-b7ad-e45b48eba65d
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-medium_0.otf'
+    format: otf
+    weight: '550'
+    style: normal
+  -
+    id: 30ec9078-3583-46b2-be72-cca8c8d2e1d0
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-demi_0.otf'
+    format: otf
+    weight: '600'
+    style: normal
+  -
+    id: 6221a156-3eeb-414b-81d5-73662d7e0b92
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-bold_0.otf'
+    format: otf
+    weight: '700'
+    style: normal
+  -
+    id: 62c326e8-5771-40ef-a32a-d153eb9445e8
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-heavy_0.otf'
+    format: otf
+    weight: '800'
+    style: normal
+  -
+    id: b107e48c-61ae-4d41-bbff-b6fa8682c32e
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-regular_0.otf'
+    format: otf
+    weight: '400'
+    style: normal
+  -
+    id: db00e900-9036-4d1f-86a6-da4033cd6baa
+    family: Aspira
+    uri: 'public://canvas/assets/aspira-light_0.otf'
+    format: otf
+    weight: '300'
+    style: normal

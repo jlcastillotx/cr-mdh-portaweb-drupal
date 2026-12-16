@@ -1,11 +1,11 @@
-uuid: eb7604d8-83b2-4479-a778-303ad0ccae7f
+uuid: 1fd7a735-1dd6-4980-9d96-f5659eb1b275
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: aUG-EM9kKTKhcsdttoYmG5tug7pU2mNOQzcpp91jfFQ
 name: medium
-label: 'Medium (220×220)'
+label: 'Medio (220×220)'
 effects:
   bddf0d06-42f9-4c75-a700-a33cafa25ea0:
     uuid: bddf0d06-42f9-4c75-a700-a33cafa25ea0

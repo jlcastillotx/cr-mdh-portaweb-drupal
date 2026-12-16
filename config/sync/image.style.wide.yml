@@ -1,11 +1,11 @@
-uuid: 801088c8-449b-481d-9888-e6c3e19ba5b7
+uuid: 2bc0b7e0-8269-4c3f-8898-e87b805eb840
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: vbPSqe3wbFSkaEY0zGy3NVpofBxcTZYrT6N2YPQX7nI
 name: wide
-label: 'Wide (1090)'
+label: 'Ancho (1090)'
 effects:
   09959c15-59ce-4f6d-90df-e2d7cf32bce5:
     uuid: 09959c15-59ce-4f6d-90df-e2d7cf32bce5

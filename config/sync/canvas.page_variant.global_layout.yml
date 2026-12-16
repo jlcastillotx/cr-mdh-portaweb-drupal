@@ -1,0 +1,298 @@
+uuid: c18da1a4-e108-4dd5-acaf-4183eed16c73
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.js.button
+    - canvas.component.js.columns
+    - canvas.component.js.footer
+    - canvas.component.js.footer-column
+    - canvas.component.js.header
+    - canvas.component.js.heading
+    - canvas.component.js.image
+    - canvas.component.js.legal-links-menu
+    - canvas.component.js.main-navigation
+    - canvas.component.js.search
+    - canvas.component.js.social-media-menu
+    - canvas.component.js.spacer
+    - canvas.component.js.text
+    - canvas.component.marker.page_content
+    - field.field.media.image.field_media_image
+    - filter.format.canvas_html_block
+    - image.style.canvas_parametrized_width
+    - media.type.image
+  content:
+    - 'file:file:b98bdbc5-fb90-4a38-9773-15063728a427'
+    - 'file:file:c6ac94a4-b193-4da9-a275-0b16f74434c3'
+    - 'media:image:0189b872-3633-4507-b225-06a6de0dbb1c'
+    - 'media:image:4c47bd58-3055-4a37-88ca-ed484dde7b82'
+  module:
+    - file
+    - media
+    - options
+    - text
+id: global_layout
+label: 'Global layout'
+description: 'Header, page content and footer shared by all pages.'
+component_tree:
+  a541ce0a-d82a-464d-8885-a10a8677f27c:
+    uuid: a541ce0a-d82a-464d-8885-a10a8677f27c
+    component_id: js.header
+    component_version: 69bbf3f1c8468208
+    inputs: {  }
+  638f3c73-587b-4bb8-ac74-79fc770ea9a5:
+    parent_uuid: a541ce0a-d82a-464d-8885-a10a8677f27c
+    slot: logo
+    uuid: 638f3c73-587b-4bb8-ac74-79fc770ea9a5
+    component_id: js.image
+    component_version: e2e1a39318c4503f
+    inputs:
+      image:
+        target_id: '1'
+      width: 195
+      height: 110
+  45c97dfd-6cc9-4afd-a6c5-66c40cadf760:
+    parent_uuid: a541ce0a-d82a-464d-8885-a10a8677f27c
+    slot: menu
+    uuid: 45c97dfd-6cc9-4afd-a6c5-66c40cadf760
+    component_id: js.main-navigation
+    component_version: 7f16a655867c0a18
+    inputs:
+      menuName: main
+  1b1962aa-c537-4dcb-8a22-dfd4302fa26b:
+    parent_uuid: a541ce0a-d82a-464d-8885-a10a8677f27c
+    slot: search
+    uuid: 1b1962aa-c537-4dcb-8a22-dfd4302fa26b
+    component_id: js.search
+    component_version: e2d1178e6600104a
+    inputs:
+      action: /search
+      paramName: q
+      placeholder: Buscar
+      label: Buscar
+  f13cce4a-f921-484f-a35f-7844e1448ec0:
+    parent_uuid: a541ce0a-d82a-464d-8885-a10a8677f27c
+    slot: social
+    uuid: f13cce4a-f921-484f-a35f-7844e1448ec0
+    component_id: js.social-media-menu
+    component_version: 7ffc4cdd855dc483
+    inputs:
+      menuName: social-media
+      theme: light
+  7bfe6f65-0089-4441-a8ae-ddcfc3424e31:
+    uuid: 7bfe6f65-0089-4441-a8ae-ddcfc3424e31
+    component_id: marker.page_content
+    component_version: 3b12c0b99a6caecc
+    inputs: {  }
+  46e63552-e004-46ac-95a6-885d7516655e:
+    uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    component_id: js.footer
+    component_version: dfca31a359b64b46
+    inputs:
+      text: 'Actualizado: Octubre 2026'
+  b54be53d-2150-4b41-81ff-596f043ca4d0:
+    parent_uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    slot: columns
+    uuid: b54be53d-2150-4b41-81ff-596f043ca4d0
+    component_id: js.footer-column
+    component_version: 7a87e7af0f4126ad
+    inputs:
+      showBackToTop: true
+  04c0c64a-915d-44ac-b0b3-10bc74458eb3:
+    parent_uuid: b54be53d-2150-4b41-81ff-596f043ca4d0
+    slot: content
+    uuid: 04c0c64a-915d-44ac-b0b3-10bc74458eb3
+    component_id: js.image
+    component_version: e2e1a39318c4503f
+    inputs:
+      image:
+        target_id: '2'
+      width: 205
+  f0cfb688-9a41-4317-b494-249ba54492b9:
+    parent_uuid: b54be53d-2150-4b41-81ff-596f043ca4d0
+    slot: content
+    uuid: f0cfb688-9a41-4317-b494-249ba54492b9
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>Su opinión es importante para nosotros.</p><p>Agradecemos sus comentarios sobre&nbsp;</p><p>nuestro sitio web, mediante la siguiente encuesta.</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  dd48d22c-45cf-4350-bf78-86b24c20cf15:
+    parent_uuid: b54be53d-2150-4b41-81ff-596f043ca4d0
+    slot: content
+    uuid: dd48d22c-45cf-4350-bf78-86b24c20cf15
+    component_id: js.button
+    component_version: bca13ff8d9d08038
+    inputs:
+      variant: brand_blue
+      text: 'Disponible aquí'
+  de462e85-e4e9-4f57-8755-a5c288f7bb51:
+    parent_uuid: b54be53d-2150-4b41-81ff-596f043ca4d0
+    slot: content
+    uuid: de462e85-e4e9-4f57-8755-a5c288f7bb51
+    component_id: js.spacer
+    component_version: 27b981a73af4b98a
+    inputs:
+      height: small
+  738f74c1-ba85-42fe-8aef-4f94284591b4:
+    parent_uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    slot: columns
+    uuid: 738f74c1-ba85-42fe-8aef-4f94284591b4
+    component_id: js.footer-column
+    component_version: 7a87e7af0f4126ad
+    inputs:
+      showBackToTop: false
+  813e4667-739a-4a59-8468-0b33069ff287:
+    parent_uuid: 738f74c1-ba85-42fe-8aef-4f94284591b4
+    slot: content
+    uuid: 813e4667-739a-4a59-8468-0b33069ff287
+    component_id: js.heading
+    component_version: 14ef3e842d9d0cf1
+    inputs:
+      heading: 'Enlaces directos'
+      textColor: blueSoft
+      headingElement: h3
+      headingSize: small
+      layout: left_aligned
+  93e36099-7368-4129-80a0-35c76756524c:
+    parent_uuid: 738f74c1-ba85-42fe-8aef-4f94284591b4
+    slot: content
+    uuid: 93e36099-7368-4129-80a0-35c76756524c
+    component_id: js.columns
+    component_version: 1ef15300728627c9
+    inputs:
+      columns: '2'
+      gap: medium
+      verticalAlignment: stretch
+  7036ef1c-c5b2-4679-9b24-e22822759faa:
+    parent_uuid: 93e36099-7368-4129-80a0-35c76756524c
+    slot: content
+    uuid: 7036ef1c-c5b2-4679-9b24-e22822759faa
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>Enlace 1</p><p>Enlace 2</p><p>Enlace 3</p><p>Enlace 4</p><p>Enlace 5</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  bb7f2fc4-9f4e-44ca-89d0-385854b1fe37:
+    parent_uuid: 93e36099-7368-4129-80a0-35c76756524c
+    slot: content
+    uuid: bb7f2fc4-9f4e-44ca-89d0-385854b1fe37
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>Enlace 6</p><p>Enlace 7</p><p>Enlace 8</p><p>Enlace 9</p><p>Enlace 10</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  202c93e0-83d6-4641-a3de-577b43ce608f:
+    parent_uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    slot: columns
+    uuid: 202c93e0-83d6-4641-a3de-577b43ce608f
+    component_id: js.footer-column
+    component_version: 7a87e7af0f4126ad
+    inputs:
+      showBackToTop: false
+  7287b636-a7e3-42ad-ba7d-b7621d62708d:
+    parent_uuid: 202c93e0-83d6-4641-a3de-577b43ce608f
+    slot: content
+    uuid: 7287b636-a7e3-42ad-ba7d-b7621d62708d
+    component_id: js.heading
+    component_version: 14ef3e842d9d0cf1
+    inputs:
+      heading: Contacto
+      textColor: blueSoft
+      headingElement: h2
+      headingSize: small
+      layout: left_aligned
+  77d89aca-4067-466f-95f2-f5a2493f7400:
+    parent_uuid: 202c93e0-83d6-4641-a3de-577b43ce608f
+    slot: content
+    uuid: 77d89aca-4067-466f-95f2-f5a2493f7400
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>&nbsp;(+506) 2539-4777</p><p><a href="mailto:comunicacionmh@hacienda.go.cr">comunicacionmh@hacienda.go.cr</a></p><p>&nbsp;</p><p>&nbsp;</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  54102e26-80cd-4560-82f2-5988c8b9e7b4:
+    parent_uuid: 202c93e0-83d6-4641-a3de-577b43ce608f
+    slot: content
+    uuid: 54102e26-80cd-4560-82f2-5988c8b9e7b4
+    component_id: js.heading
+    component_version: 14ef3e842d9d0cf1
+    inputs:
+      heading: Horario
+      textColor: blueSoft
+      headingElement: h2
+      headingSize: small
+      layout: left_aligned
+  462e7e8f-c3da-4845-b26c-67bff67c1184:
+    parent_uuid: 202c93e0-83d6-4641-a3de-577b43ce608f
+    slot: content
+    uuid: 462e7e8f-c3da-4845-b26c-67bff67c1184
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>Lunes a Viernes, 8:00 a.m. - 4:00 p.m.</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  1cfd192f-ae66-4561-b65d-bfe3ce74cb63:
+    parent_uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    slot: columns
+    uuid: 1cfd192f-ae66-4561-b65d-bfe3ce74cb63
+    component_id: js.footer-column
+    component_version: 7a87e7af0f4126ad
+    inputs:
+      showBackToTop: false
+  96be389a-eac6-46ae-b191-df2eea3dd56e:
+    parent_uuid: 1cfd192f-ae66-4561-b65d-bfe3ce74cb63
+    slot: content
+    uuid: 96be389a-eac6-46ae-b191-df2eea3dd56e
+    component_id: js.heading
+    component_version: 14ef3e842d9d0cf1
+    inputs:
+      heading: Dirección
+      textColor: blueSoft
+      headingElement: h2
+      headingSize: small
+      layout: left_aligned
+  09c5d8ca-33f1-418b-a0c2-6a6b30242cbc:
+    parent_uuid: 1cfd192f-ae66-4561-b65d-bfe3ce74cb63
+    slot: content
+    uuid: 09c5d8ca-33f1-418b-a0c2-6a6b30242cbc
+    component_id: js.text
+    component_version: bd17b7e73044e0d8
+    inputs:
+      text:
+        value: '<p>San José, Costa Rica</p><p>Avenida 2da, calles 3 y 5</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>'
+        format: canvas_html_block
+      textSize: small
+      textColor: white
+  ee22082f-9e22-4f7b-8fc2-b49d629ab4fd:
+    parent_uuid: 1cfd192f-ae66-4561-b65d-bfe3ce74cb63
+    slot: content
+    uuid: ee22082f-9e22-4f7b-8fc2-b49d629ab4fd
+    component_id: js.social-media-menu
+    component_version: 7ffc4cdd855dc483
+    inputs:
+      menuName: social-media
+      theme: dark
+  9d2f24c1-e6f0-4ba6-85e2-3b16ba79fb1c:
+    parent_uuid: 46e63552-e004-46ac-95a6-885d7516655e
+    slot: legalLinks
+    uuid: 9d2f24c1-e6f0-4ba6-85e2-3b16ba79fb1c
+    component_id: js.legal-links-menu
+    component_version: 74b4e5baa0e26f2a
+    inputs:
+      menuName: legal-links

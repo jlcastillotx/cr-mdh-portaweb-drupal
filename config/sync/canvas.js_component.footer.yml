@@ -1,0 +1,20 @@
+uuid: 7488e539-060f-409c-a7a3-28529c92611a
+langcode: en
+status: true
+dependencies: {  }
+machineName: footer
+name: Footer
+type: external
+required: {  }
+props:
+  text:
+    type: string
+    title: Text
+    examples:
+      - 'Actualizado: Octubre 2026'
+slots:
+  columns:
+    title: Columns
+  legalLinks:
+    title: 'Legal Links'
+dataDependencies: {  }

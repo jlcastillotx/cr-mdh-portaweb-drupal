@@ -1,10 +1,10 @@
-uuid: 2d6a036b-23f6-45cf-8475-b07e848f2af4
+uuid: 6ed4ae11-5998-4fac-b806-ea9574f7aca4
 langcode: en
 status: true
 dependencies: {  }
 _core:
   default_config_hash: PWTsHiwkIfp5TW-iTBc9AhBtvbYY6wrp3MopazQ-95o
-name: Tags
+name: Etiquetas
 vid: tags
 description: 'Use tags to group content on similar topics into categories.'
 weight: 0

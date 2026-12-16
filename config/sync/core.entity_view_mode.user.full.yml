@@ -1,4 +1,4 @@
-uuid: 0704e3f6-66f9-4ef8-8b84-cb765cc9099d
+uuid: b0416a29-46ed-4a72-87af-645624e87083
 langcode: en
 status: false
 dependencies:
@@ -7,7 +7,7 @@ dependencies:
 _core:
   default_config_hash: ZbXunWS_xAvMZXFfinyvClDAb_RCVLt7gAzE3v16E-Q
 id: user.full
-label: 'User account'
+label: 'Cuenta de usuario'
 description: ''
 targetEntityType: user
 cache: true

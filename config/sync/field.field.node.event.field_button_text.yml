@@ -1,0 +1,23 @@
+uuid: b5daf317-0457-441d-a4f5-d4cd94760259
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_button_text
+    - node.type.event
+  module:
+    - link
+id: node.event.field_button_text
+field_name: field_button_text
+entity_type: node
+bundle: event
+label: 'Texto del botón'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

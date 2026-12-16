@@ -1,0 +1,16 @@
+uuid: c460ec51-2cba-47bc-8f95-869a5948c3d4
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+  enforced:
+    module:
+      - media_library
+_core:
+  default_config_hash: h9eGjVAfAa4nod-BMI9TzN2uZwl7_WhRYREJZlOC6fs
+id: media.media_library
+label: 'Biblioteca de medios'
+description: null
+targetEntityType: media
+cache: true

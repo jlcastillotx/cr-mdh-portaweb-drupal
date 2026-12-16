@@ -1,0 +1,134 @@
+uuid: d6a1cb91-ca7d-4424-80d6-fbccb1c8944a
+langcode: en
+status: true
+dependencies: {  }
+machineName: icon
+name: Icon
+type: external
+required:
+  - icon
+props:
+  icon:
+    type: string
+    enum:
+      - home
+      - search
+      - user
+      - mail
+      - phone
+      - calendar
+      - document
+      - download
+      - external_link
+      - arrow_right
+      - check
+      - info
+      - arrow_up
+      - world_check
+      - payment_calendar
+      - consultation
+      - treasury
+      - accounting
+      - shopping_cart
+      - fiscal_report
+      - statistics
+      - budget
+      - network
+      - illicit_trade
+      - documents
+    'meta:enum':
+      home: Home
+      search: Search
+      user: User
+      mail: Mail
+      phone: Phone
+      calendar: Calendar
+      document: Document
+      download: Download
+      external_link: 'External link'
+      arrow_right: 'Arrow right'
+      check: Check
+      info: Info
+      arrow_up: 'Arrow up'
+      world_check: 'Customs (globe with check)'
+      payment_calendar: 'Payment calendar'
+      consultation: 'Public consultation'
+      treasury: 'Treasury (coins)'
+      accounting: 'Accounting procedures'
+      shopping_cart: 'Public procurement (cart)'
+      fiscal_report: 'Fiscal report'
+      statistics: 'Statistics (bars)'
+      budget: 'Budget (money bag)'
+      network: 'Integrated system (network)'
+      illicit_trade: 'Illicit trade commission'
+      documents: Documents
+    title: Icon
+    examples:
+      - home
+  size:
+    type: string
+    enum:
+      - small
+      - medium
+      - large
+      - extra_large
+    'meta:enum':
+      small: Small
+      medium: Medium
+      large: Large
+      extra_large: 'Extra Large'
+    title: Size
+    examples:
+      - medium
+  color:
+    type: string
+    enum:
+      - current
+      - navy
+      - blue
+      - white
+      - orange
+    'meta:enum':
+      current: 'Inherit text color'
+      navy: Navy
+      blue: Blue
+      white: White
+      orange: Orange
+    title: Color
+    examples:
+      - current
+  marginTop:
+    type: integer
+    title: 'Margin top'
+    description: Pixels.
+    examples:
+      - 0
+  marginRight:
+    type: integer
+    title: 'Margin right'
+    description: Pixels.
+    examples:
+      - 0
+  marginBottom:
+    type: integer
+    title: 'Margin bottom'
+    description: Pixels.
+    examples:
+      - 0
+  marginLeft:
+    type: integer
+    title: 'Margin left'
+    description: Pixels.
+    examples:
+      - 0
+  link:
+    type: string
+    format: uri-reference
+    title: Link
+  accessibleLabel:
+    type: string
+    title: 'Accessible label'
+    examples:
+      - 'Home page'
+slots: {  }
+dataDependencies: {  }

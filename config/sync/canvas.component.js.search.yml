@@ -1,0 +1,66 @@
+uuid: e9417808-c04a-4d15-b0ee-13f6bdc68f82
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.search
+active_version: e2d1178e6600104a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        action:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /search
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        paramName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: q
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        placeholder:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Buscar
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+        label:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Buscar
+          expression: ℹ︎string␟value
+          derived_schema_metadata:
+            string_shape: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: Search
+id: js.search
+provider: null
+source: js
+source_local_id: search

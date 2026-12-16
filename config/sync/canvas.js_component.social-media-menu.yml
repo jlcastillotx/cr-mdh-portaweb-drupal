@@ -1,0 +1,29 @@
+uuid: c8ecae67-e99c-4e86-91b2-8d4b0f772135
+langcode: en
+status: true
+dependencies: {  }
+machineName: social-media-menu
+name: 'Social media menu'
+type: external
+required: {  }
+props:
+  menuName:
+    type: string
+    title: 'Menu name'
+    description: 'Machine name of the Drupal menu to render.'
+    examples:
+      - social-media
+  theme:
+    type: string
+    enum:
+      - light
+      - dark
+    'meta:enum':
+      light: Light
+      dark: Dark
+    title: Theme
+    description: 'Light shows navy icons on a light background. Dark shows white icons on a navy background.'
+    examples:
+      - light
+slots: {  }
+dataDependencies: {  }

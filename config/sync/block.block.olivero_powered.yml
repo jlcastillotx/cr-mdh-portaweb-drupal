@@ -1,4 +1,4 @@
-uuid: 27dab3d2-fe04-40db-aeb5-fa54e46611d4
+uuid: d090d652-22a5-4a5c-a6fb-a6d17a640cfe
 langcode: en
 status: true
 dependencies:
@@ -16,7 +16,7 @@ provider: null
 plugin: system_powered_by_block
 settings:
   id: system_powered_by_block
-  label: 'Powered by Drupal'
+  label: 'Funciona con Drupal'
   label_display: '0'
   provider: system
 visibility: {  }

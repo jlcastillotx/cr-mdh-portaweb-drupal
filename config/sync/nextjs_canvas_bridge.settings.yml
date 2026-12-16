@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: V9ZHYgcDyxQesze5ku_8q5KHjfxnE1FNPmKH8kgXqZc
+identity_mappings:
+  -
+    issuer: 'urn:ministeriohacienda:local-development'
+    subject: canvas-editor-demo
+    uid: 25

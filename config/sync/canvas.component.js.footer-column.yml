@@ -1,0 +1,31 @@
+uuid: eac1d4ca-6e04-41fb-ad0b-bbb3be93f0fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.footer-column
+active_version: 7a87e7af0f4126ad
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        showBackToTop:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: false
+          expression: ℹ︎boolean␟value
+          derived_schema_metadata: {  }
+    fallback_metadata:
+      slot_definitions:
+        content:
+          title: Content
+label: 'Footer Column'
+id: js.footer-column
+provider: null
+source: js
+source_local_id: footer-column
