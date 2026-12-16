@@ -1,0 +1,40 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+    - content_moderation
+id: canvas_page_editorial
+label: 'Canvas page editorial'
+type: content_moderation
+type_settings:
+  states:
+    draft:
+      label: Draft
+      weight: -5
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 0
+      published: true
+      default_revision: true
+  transitions:
+    create_new_draft:
+      label: 'Create new draft'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: Publish
+      from:
+        - draft
+        - published
+      to: published
+      weight: 1
+  entity_types:
+    canvas_page:
+      - canvas_page
+  default_moderation_state: draft

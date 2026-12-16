@@ -1,0 +1,19 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+  Drupal\authentication_user_mapping\IdentityMappingStorage:
+    arguments:
+      $database: '@database'
+      $lock: '@lock'
+    public: true
+  Drupal\authentication_user_mapping\Controller\IdentityResolutionController:
+    arguments:
+      $assertionVerifier: '@Drupal\nextjs_canvas_bridge\BridgeAssertionVerifier'
+      $mappingStorage: '@Drupal\authentication_user_mapping\IdentityMappingStorage'
+      $database: '@database'
+      $lock: '@lock'
+      $queueFactory: '@queue'
+      $currentUser: '@current_user'
+      $permissionHandler: '@user.permissions'
+    public: true

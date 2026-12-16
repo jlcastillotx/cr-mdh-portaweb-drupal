@@ -1,0 +1,32 @@
+nextjs_canvas_bridge.canvas_page_write:
+  path: '/api/canvas-bridge/pages/{canvas_page_id}'
+  defaults:
+    _controller: 'Drupal\nextjs_canvas_bridge\Controller\CanvasPageWriteController::write'
+  requirements:
+    _access: 'TRUE'
+    canvas_page_id: '\d+'
+  methods: [PATCH]
+  options:
+    _format: 'json'
+
+nextjs_canvas_bridge.canvas_page_read:
+  path: '/api/canvas-bridge/pages/{canvas_page_id}'
+  defaults:
+    _controller: 'Drupal\nextjs_canvas_bridge\Controller\CanvasPageWriteController::read'
+  requirements:
+    _access: 'TRUE'
+    canvas_page_id: '\d+'
+  methods: [GET]
+  options:
+    _format: 'json'
+
+nextjs_canvas_bridge.canvas_page_list:
+  path: '/api/canvas-bridge/pages-list/{offset}'
+  defaults:
+    _controller: 'Drupal\nextjs_canvas_bridge\Controller\CanvasPageWriteController::list'
+  requirements:
+    _access: 'TRUE'
+    offset: '\d+'
+  methods: [GET]
+  options:
+    _format: 'json'

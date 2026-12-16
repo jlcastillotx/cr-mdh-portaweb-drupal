@@ -1,0 +1,8 @@
+name: Next.js Canvas Bridge
+type: module
+description: Provides an authenticated, per-editor write boundary for Drupal Canvas pages.
+package: Custom
+core_version_requirement: ^11
+dependencies:
+  - drupal:canvas
+  - drupal:content_moderation

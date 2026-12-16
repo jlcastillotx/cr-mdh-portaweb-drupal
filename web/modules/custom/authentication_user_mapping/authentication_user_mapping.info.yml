@@ -1,0 +1,7 @@
+name: 'authentication user mapping'
+type: module
+description: 'Resolves trusted external identities to Drupal user accounts'
+package: Custom
+core_version_requirement: ^11
+dependencies:
+  - drupal:nextjs_canvas_bridge

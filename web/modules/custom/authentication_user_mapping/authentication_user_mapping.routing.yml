@@ -1,0 +1,19 @@
+authentication_user_mapping.resolve:
+  path: '/api/authentication-user-mapping/resolve'
+  defaults:
+    _controller: 'Drupal\authentication_user_mapping\Controller\IdentityResolutionController::resolve'
+  requirements:
+    _access: 'TRUE'
+  methods: [POST]
+  options:
+    _format: 'json'
+
+authentication_user_mapping.permissions:
+  path: '/api/authentication-user-mapping/permissions'
+  defaults:
+    _controller: 'Drupal\authentication_user_mapping\Controller\IdentityResolutionController::permissions'
+  requirements:
+    _access: 'TRUE'
+  methods: [GET]
+  options:
+    _format: 'json'

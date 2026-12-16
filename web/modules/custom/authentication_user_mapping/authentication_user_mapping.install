@@ -1,0 +1,47 @@
+<?php
+
+/**
+ * @file
+ * Install and update hooks for the authentication user mapping module.
+ */
+
+/**
+ * Implements hook_schema().
+ */
+function authentication_user_mapping_schema(): array {
+  $schema['authentication_user_mapping'] = [
+    'description' => 'Maps trusted external identities to Drupal user accounts.',
+    'fields' => [
+      'identity_hash' => [
+        'description' => 'SHA-256 hash of issuer and subject separated by a null byte.',
+        'type' => 'varchar',
+        'length' => 64,
+        'not null' => TRUE,
+      ],
+      'issuer' => [
+        'description' => 'Original identity issuer.',
+        'type' => 'text',
+        'size' => 'big',
+        'not null' => TRUE,
+      ],
+      'subject' => [
+        'description' => 'Original immutable identity subject.',
+        'type' => 'text',
+        'size' => 'big',
+        'not null' => TRUE,
+      ],
+      'uid' => [
+        'description' => 'Drupal user ID.',
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+    ],
+    'primary key' => ['identity_hash'],
+    'indexes' => [
+      'uid' => ['uid'],
+    ],
+  ];
+
+  return $schema;
+}

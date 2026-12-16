@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+  Drupal\nextjs_canvas_bridge\BridgeAssertionVerifier:
+    arguments:
+      $lock: '@lock'
+    public: true
+  Drupal\nextjs_canvas_bridge\Controller\CanvasPageWriteController:
+    arguments:
+      $lock: '@lock'
+    public: true

@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * @file
+ * Hooks for the authentication user mapping module.
+ */
+
+/**
+ * Implements hook_mail().
+ */
+function authentication_user_mapping_mail($key, &$message, $params): void {
+  if ($key !== 'pending_account_created') {
+    return;
+  }
+
+  $options = ['langcode' => $message['langcode']];
+  $message['subject'] = t('New external identity account pending review', [], $options);
+  $message['body'][] = t('The account @name is awaiting administrator review.', [
+    '@name' => $params['account_name'],
+  ], $options);
+  $message['body'][] = t('Review the account: @url', ['@url' => $params['review_url']], $options);
+}

@@ -1,0 +1,19 @@
+nextjs_canvas_bridge.settings:
+  type: config_object
+  label: 'Next.js Canvas bridge settings'
+  mapping:
+    identity_mappings:
+      type: sequence
+      label: 'Editor identity mappings'
+      sequence:
+        type: mapping
+        mapping:
+          issuer:
+            type: string
+            label: 'Identity issuer'
+          subject:
+            type: string
+            label: 'Identity subject'
+          uid:
+            type: integer
+            label: 'Drupal user ID'
