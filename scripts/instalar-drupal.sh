@@ -69,6 +69,17 @@ for m in basic_auth portal_editorial; do
 done
 drush php:script /var/www/html/scripts/configurar-editorial.php
 
+# Identidad por Drupal (Entra ID + tokens para el portal de editores): solo donde el IaC la activa.
+if [ -n "${ENTRA_CLIENT_ID:-}" ]; then
+  for m in openid_connect simple_oauth; do
+    if ! drush pm:list --status=enabled --field=name 2>/dev/null | grep -qx "$m"; then
+      echo "Habilitando $m..."
+      drush pm:install --yes "$m"
+    fi
+  done
+  drush php:script /var/www/html/scripts/configurar-identidad.php
+fi
+
 echo "s3fs: validando el bucket y refrescando la caché de metadatos..."
 drush s3fs:refresh-cache
 drush cache:rebuild

@@ -80,6 +80,43 @@ if ($media_bucket !== '') {
   $config['s3fs.settings']['domain'] = $media_domain;
 }
 
+// Identidad: inicio de sesión con Entra ID (openid_connect) y tokens para el portal de editores (simple_oauth).
+// Solo donde el IaC lo activa (editor_auth.mode = "drupal"; hoy qa). Los secretos llegan de Secrets Manager.
+// - EDITOR_URL_PUBLICA: dominio https del portal de editores. El ALB editorial manda a Drupal las rutas de
+//   inicio de sesión (/user/*, /openid-connect/*, /oauth/*); el módulo portal_editorial las marca como https.
+// - El inicio automático hacia Entra ID solo corre en ese dominio. Por el ALB interno (:8081, HTTP) queda el
+//   formulario local de Drupal como acceso de emergencia para administradores.
+$editor_url = rtrim((string) $env('EDITOR_URL_PUBLICA', ''), '/');
+$editor_host = $editor_url !== '' ? (string) parse_url($editor_url, PHP_URL_HOST) : '';
+if ($editor_host !== '') {
+  $settings['trusted_host_patterns'][] = '^' . preg_quote($editor_host) . '$';
+  $settings['portal_editor_host'] = $editor_host;
+}
+$entra_client_id = $env('ENTRA_CLIENT_ID');
+if ($entra_client_id !== NULL) {
+  $config['openid_connect.client.entra']['settings']['client_id'] = $entra_client_id;
+  $config['openid_connect.client.entra']['settings']['client_secret'] = $env('ENTRA_CLIENT_SECRET', '');
+  $config['openid_connect.settings']['autostart_login'] = $editor_host !== '' && ($_SERVER['HTTP_HOST'] ?? '') === $editor_host;
+}
+// Llaves RSA con las que simple_oauth firma los tokens (iguales en todas las tareas). La librería exige archivos
+// con permisos 600: se escriben una vez por contenedor y por usuario del sistema (Apache y drush).
+$oauth_keys = ['private' => $env('OAUTH_PRIVATE_KEY', ''), 'public' => $env('OAUTH_PUBLIC_KEY', '')];
+if ($oauth_keys['private'] !== '' && $oauth_keys['public'] !== '') {
+  $oauth_dir = sys_get_temp_dir() . '/simple_oauth-' . (function_exists('posix_geteuid') ? posix_geteuid() : 'php');
+  if (!is_dir($oauth_dir)) {
+    mkdir($oauth_dir, 0700, TRUE);
+  }
+  foreach ($oauth_keys as $tipo => $pem) {
+    $archivo = "$oauth_dir/$tipo.key";
+    if (!is_file($archivo)) {
+      file_put_contents($archivo, $pem, LOCK_EX);
+      chmod($archivo, 0600);
+    }
+    $config['simple_oauth.settings']["{$tipo}_key"] = $archivo;
+  }
+}
+unset($oauth_keys);
+
 // Ajustes locales opcionales (no se versionan).
 if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
   include $app_root . '/' . $site_path . '/settings.local.php';

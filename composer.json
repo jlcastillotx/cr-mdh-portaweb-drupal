@@ -21,7 +21,9 @@
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
         "drupal/jsonapi_menu_items": "^1.2",
+        "drupal/openid_connect": "3.0.0-alpha11",
         "drupal/s3fs": "^3.7",
+        "drupal/simple_oauth": "^6.1",
         "drush/drush": "^13"
     },
     "conflict": {

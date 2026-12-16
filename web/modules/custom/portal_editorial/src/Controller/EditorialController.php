@@ -13,8 +13,9 @@ use Symfony\Component\HttpFoundation\Request;
  *
  * Trabaja siempre sobre la última revisión del nodo (puede ser un borrador que va por delante de la versión
  * publicada). La versión publicada no cambia hasta que se aplica la transición "publish".
- * Quién hizo el cambio queda en el mensaje de la revisión: la cuenta de servicio escribe en nombre del editor
- * autenticado en el portal (Entra ID / Gestor de Identidad).
+ * Quién hizo el cambio queda como autor de la revisión y en su mensaje. Con token de Drupal (Entra ID por Drupal)
+ * el autor es la cuenta del propio editor; con la cuenta de servicio transitoria de dev, el mensaje lleva el correo
+ * que envía el portal.
  */
 class EditorialController extends ControllerBase {
 
@@ -38,7 +39,7 @@ class EditorialController extends ControllerBase {
    */
   public function guardar(NodeInterface $node, Request $request): JsonResponse {
     $datos = json_decode($request->getContent(), TRUE) ?: [];
-    $editor = $this->texto($datos['editor'] ?? '');
+    $editor = $this->editor($datos);
     if ($editor === '' || trim((string) ($datos['titulo'] ?? '')) === '') {
       return $this->json(['error' => 'Faltan titulo o editor.'], 422);
     }
@@ -69,7 +70,7 @@ class EditorialController extends ControllerBase {
    */
   public function transicion(NodeInterface $node, Request $request): JsonResponse {
     $datos = json_decode($request->getContent(), TRUE) ?: [];
-    $editor = $this->texto($datos['editor'] ?? '');
+    $editor = $this->editor($datos);
     $id = (string) ($datos['transicion'] ?? '');
     if ($editor === '' || $id === '') {
       return $this->json(['error' => 'Faltan transicion o editor.'], 422);
@@ -121,6 +122,33 @@ class EditorialController extends ControllerBase {
       }
     }
     return $this->json(['pendientes' => array_slice($lista, 0, 50)]);
+  }
+
+  /**
+   * GET /api/editorial/yo: el usuario de Drupal dueño del token (portal de editores con Entra ID).
+   */
+  public function yo(): JsonResponse {
+    $cuenta = $this->currentUser();
+    return $this->json([
+      'uid' => (int) $cuenta->id(),
+      'nombre' => $cuenta->getDisplayName(),
+      'correo' => (string) $cuenta->getEmail(),
+      'roles' => array_values($cuenta->getRoles(TRUE)),
+    ]);
+  }
+
+  /**
+   * Quién firma el cambio en el historial.
+   *
+   * Con token de usuario (oauth2) es siempre la cuenta de Drupal del editor. Con la cuenta de servicio de dev
+   * (autenticación básica) es el correo que envía el portal.
+   */
+  private function editor(array $datos): string {
+    $cuenta = $this->currentUser();
+    if (in_array('portal_editor', $cuenta->getRoles(TRUE), TRUE)) {
+      return $this->texto($datos['editor'] ?? '');
+    }
+    return $this->texto($cuenta->getEmail() ?: $cuenta->getDisplayName());
   }
 
   private function ultimaRevision(NodeInterface $node): NodeInterface {

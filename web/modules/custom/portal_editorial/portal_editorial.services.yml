@@ -1,0 +1,6 @@
+services:
+  portal_editorial.editor_https:
+    class: Drupal\portal_editorial\StackMiddleware\EditorHttps
+    arguments: ['@settings']
+    tags:
+      - { name: http_middleware, priority: 400 }

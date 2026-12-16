@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Portal editorial: ajustes del inicio de sesión con Entra ID (openid_connect).
+ */
+
+/**
+ * Implements hook_openid_connect_userinfo_alter().
+ *
+ * - Correo: Entra ID no siempre envía "email"; se usa el nombre de usuario (UPN) como respaldo, en minúsculas,
+ *   para encontrar la misma cuenta de Drupal en cada ingreso.
+ * - Grupos: openid_connect asigna roles con el claim "groups". Se suman los roles de aplicación de Entra ID
+ *   ("roles"), así el mapeo admite tanto el id de un grupo como el valor de un rol de aplicación.
+ */
+function portal_editorial_openid_connect_userinfo_alter(array &$userinfo, array $context): void {
+  $correo = ($userinfo['email'] ?? '') ?: (($userinfo['preferred_username'] ?? '') ?: ($userinfo['upn'] ?? ''));
+  $userinfo['email'] = mb_strtolower(trim((string) $correo));
+  $grupos = array_merge((array) ($userinfo['groups'] ?? []), (array) ($userinfo['roles'] ?? []));
+  if ($grupos) {
+    $userinfo['groups'] = array_values(array_unique(array_map('strval', $grupos)));
+  }
+}

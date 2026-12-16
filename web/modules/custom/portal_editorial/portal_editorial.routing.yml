@@ -1,5 +1,7 @@
-# API del portal de editores. Solo autenticación básica (cuenta de servicio) y solo por el listener 8081 del ALB
-# interno (el 8080 público solo deja pasar GET/HEAD y estas rutas exigen el permiso de la cuenta de servicio).
+# API del portal de editores, solo por el listener 8081 del ALB interno (el 8080 público solo deja pasar GET/HEAD
+# y estas rutas exigen el permiso "use portal editorial api").
+# - oauth2: token de Drupal (simple_oauth) del editor que inició sesión con Entra ID; Drupal aplica sus permisos.
+# - basic_auth: cuenta de servicio transitoria de dev (portal.editor), mientras dev no use la identidad por Drupal.
 portal_editorial.pendientes:
   path: '/api/editorial/pendientes'
   defaults:
@@ -9,7 +11,7 @@ portal_editorial.pendientes:
     _permission: 'use portal editorial api'
     _format: json
   options:
-    _auth: ['basic_auth']
+    _auth: ['oauth2', 'basic_auth']
 
 portal_editorial.ver:
   path: '/api/editorial/nodo/{node}'
@@ -21,7 +23,7 @@ portal_editorial.ver:
     _format: json
     node: \d+
   options:
-    _auth: ['basic_auth']
+    _auth: ['oauth2', 'basic_auth']
     parameters:
       node:
         type: entity:node
@@ -36,7 +38,7 @@ portal_editorial.guardar:
     _format: json
     node: \d+
   options:
-    _auth: ['basic_auth']
+    _auth: ['oauth2', 'basic_auth']
     parameters:
       node:
         type: entity:node
@@ -51,7 +53,30 @@ portal_editorial.transicion:
     _format: json
     node: \d+
   options:
-    _auth: ['basic_auth']
+    _auth: ['oauth2', 'basic_auth']
     parameters:
       node:
         type: entity:node
+
+portal_editorial.yo:
+  path: '/api/editorial/yo'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\EditorialController::yo'
+  methods: [GET]
+  requirements:
+    _permission: 'use portal editorial api'
+    _format: json
+  options:
+    _auth: ['oauth2', 'basic_auth']
+
+# Cierre de la sesión de Drupal desde el portal de editores (dominio del portal, por el ALB editorial). Sin token
+# CSRF a propósito: solo cierra la sesión y vuelve al portal.
+portal_editorial.salir:
+  path: '/portal/salir'
+  defaults:
+    _controller: '\Drupal\portal_editorial\Controller\SesionController::salir'
+  methods: [GET]
+  requirements:
+    _access: 'TRUE'
+  options:
+    no_cache: TRUE
