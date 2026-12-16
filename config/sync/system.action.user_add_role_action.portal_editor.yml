@@ -1,0 +1,14 @@
+uuid: 47296cb8-11fa-4075-9b5a-5d35129b7b30
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.portal_editor
+  module:
+    - user
+id: user_add_role_action.portal_editor
+label: 'Add the Cuenta de servicio del portal de editores role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: portal_editor

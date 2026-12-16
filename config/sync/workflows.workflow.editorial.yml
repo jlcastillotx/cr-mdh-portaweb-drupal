@@ -1,0 +1,85 @@
+uuid: 7119228b-a2da-4bbd-aea2-060c5e7bd1e8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+    - node.type.page
+  module:
+    - content_moderation
+_core:
+  default_config_hash: T7gMMyFbTYLalxpIOnzJebvek2OW0b1RgLVE9I2y228
+id: editorial
+label: 'Flujo editorial del portal'
+type: content_moderation
+type_settings:
+  states:
+    archived:
+      label: Archivado
+      weight: 5
+      published: false
+      default_revision: true
+    draft:
+      label: Borrador
+      weight: -5
+      published: false
+      default_revision: false
+    published:
+      label: Publicado
+      weight: 0
+      published: true
+      default_revision: true
+    review:
+      label: 'En revisión'
+      weight: -2
+  transitions:
+    archive:
+      label: Archivar
+      from:
+        - published
+      to: archived
+      weight: 4
+    archived_draft:
+      label: 'Restaurar como borrador'
+      from:
+        - archived
+      to: draft
+      weight: 5
+    archived_published:
+      label: 'Restaurar publicado'
+      from:
+        - archived
+      to: published
+      weight: 6
+    create_new_draft:
+      label: 'Guardar borrador'
+      from:
+        - draft
+        - published
+      to: draft
+      weight: 0
+    publish:
+      label: 'Aprobar y publicar'
+      from:
+        - draft
+        - published
+        - review
+      to: published
+      weight: 3
+    reject:
+      label: 'Devolver a borrador'
+      from:
+        - review
+      to: draft
+      weight: 6
+    submit_review:
+      label: 'Enviar a revisión'
+      from:
+        - draft
+      to: review
+      weight: 5
+  entity_types:
+    node:
+      - article
+      - page
+  default_moderation_state: draft
