@@ -107,8 +107,8 @@ $rol->save();
 echo 'Rol editor_portal para: ' . implode(', ', $grupos) . ".\n";
 
 // Alcance OAuth "editorial": el token solo lleva el rol editor_portal, y solo si el usuario lo tiene.
-$alcance = Oauth2Scope::load('editorial') ?: Oauth2Scope::create(['id' => 'editorial']);
-$alcance->set('name', 'editorial');
+// simple_oauth arma el id a partir del nombre: create() exige "name".
+$alcance = Oauth2Scope::load('editorial') ?: Oauth2Scope::create(['name' => 'editorial']);
 $alcance->set('description', 'Portal de editores: API editorial con los permisos del editor');
 $alcance->set('grant_types', [
   'authorization_code' => ['status' => TRUE, 'description' => 'Ingreso al portal de editores'],
