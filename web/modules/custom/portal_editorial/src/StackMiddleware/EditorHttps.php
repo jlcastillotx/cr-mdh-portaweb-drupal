@@ -26,7 +26,8 @@ class EditorHttps implements HttpKernelInterface {
    */
   public function handle(Request $request, int $type = self::MAIN_REQUEST, bool $catch = TRUE): Response {
     $host = (string) $this->settings->get('portal_editor_host', '');
-    if ($host !== '' && strcasecmp($request->getHttpHost(), $host) === 0) {
+    // getHost() sin puerto: el ALB agrega el puerto del listener al Host cuando no es 80 ni 443.
+    if ($host !== '' && strcasecmp($request->getHost(), $host) === 0) {
       $request->server->set('HTTPS', 'on');
       $request->server->set('SERVER_PORT', 443);
     }

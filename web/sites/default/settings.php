@@ -96,7 +96,9 @@ $entra_client_id = $env('ENTRA_CLIENT_ID');
 if ($entra_client_id !== NULL) {
   $config['openid_connect.client.entra']['settings']['client_id'] = $entra_client_id;
   $config['openid_connect.client.entra']['settings']['client_secret'] = $env('ENTRA_CLIENT_SECRET', '');
-  $config['openid_connect.settings']['autostart_login'] = $editor_host !== '' && ($_SERVER['HTTP_HOST'] ?? '') === $editor_host;
+  // Sin el puerto: el ALB agrega el puerto del listener al Host cuando no es 80 ni 443.
+  $host_peticion = strtolower(preg_replace('/:\d+$/', '', (string) ($_SERVER['HTTP_HOST'] ?? '')));
+  $config['openid_connect.settings']['autostart_login'] = $editor_host !== '' && $host_peticion === strtolower($editor_host);
 }
 // Llaves RSA con las que simple_oauth firma los tokens (iguales en todas las tareas). La librería exige archivos
 // con permisos 600: se escriben una vez por contenedor y por usuario del sistema (Apache y drush).
