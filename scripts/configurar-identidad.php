@@ -12,7 +12,8 @@
  * - Cliente "entra" de openid_connect (genérico, endpoints del tenant, id_token verificado). El client secret no
  *   se guarda en la base: settings.php lo toma de ENTRA_CLIENT_SECRET.
  * - Rol editor_portal: lo asigna openid_connect a quien traiga en el token alguno de los grupos o roles de
- *   aplicación de ENTRA_GRUPOS_EDITORES (separados por coma). Se quita si deja de traerlo.
+ *   aplicación de ENTRA_GRUPOS_EDITORES (separados por coma). Se quita si deja de traerlo. El valor
+ *   "entra:autenticado" lo llevan todos los que entran con Entra ID (ver portal_editorial.module).
  * - Alcance OAuth "editorial" (otorga el rol editor_portal) y cliente OAuth del portal de editores (código de
  *   autorización con PKCE y secreto, sin pantalla de consentimiento).
  */

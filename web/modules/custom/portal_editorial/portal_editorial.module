@@ -12,12 +12,12 @@
  *   para encontrar la misma cuenta de Drupal en cada ingreso.
  * - Grupos: openid_connect asigna roles con el claim "groups". Se suman los roles de aplicación de Entra ID
  *   ("roles"), así el mapeo admite tanto el id de un grupo como el valor de un rol de aplicación.
+ * - "entra:autenticado": marca que llevan todos los que inician sesión con Entra ID. Mapeada a un rol, da ese rol
+ *   a todo usuario asignado a la aplicación en Entra ID (qa, temporal, mientras se definen los roles finos).
  */
 function portal_editorial_openid_connect_userinfo_alter(array &$userinfo, array $context): void {
   $correo = ($userinfo['email'] ?? '') ?: (($userinfo['preferred_username'] ?? '') ?: ($userinfo['upn'] ?? ''));
   $userinfo['email'] = mb_strtolower(trim((string) $correo));
-  $grupos = array_merge((array) ($userinfo['groups'] ?? []), (array) ($userinfo['roles'] ?? []));
-  if ($grupos) {
-    $userinfo['groups'] = array_values(array_unique(array_map('strval', $grupos)));
-  }
+  $grupos = array_merge((array) ($userinfo['groups'] ?? []), (array) ($userinfo['roles'] ?? []), ['entra:autenticado']);
+  $userinfo['groups'] = array_values(array_unique(array_map('strval', $grupos)));
 }
