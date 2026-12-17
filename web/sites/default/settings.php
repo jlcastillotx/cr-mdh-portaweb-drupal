@@ -80,6 +80,27 @@ if ($media_bucket !== '') {
   $config['s3fs.settings']['domain'] = $media_domain;
 }
 
+// Llaves RSA con las que simple_oauth firma los tokens (iguales en todas las tareas; llegan de Secrets Manager por
+// OAUTH_PRIVATE_KEY y OAUTH_PUBLIC_KEY). La librería exige archivos con permisos 600: se escriben una vez por
+// contenedor y por usuario del sistema (Apache y drush). Sin esas variables (equipo local) se usan las rutas de la
+// configuración exportada.
+$oauth_keys = ['private' => $env('OAUTH_PRIVATE_KEY', ''), 'public' => $env('OAUTH_PUBLIC_KEY', '')];
+if ($oauth_keys['private'] !== '' && $oauth_keys['public'] !== '') {
+  $oauth_dir = sys_get_temp_dir() . '/simple_oauth-' . (function_exists('posix_geteuid') ? posix_geteuid() : 'php');
+  if (!is_dir($oauth_dir)) {
+    mkdir($oauth_dir, 0700, TRUE);
+  }
+  foreach ($oauth_keys as $tipo => $pem) {
+    $archivo = "$oauth_dir/$tipo.key";
+    if (!is_file($archivo)) {
+      file_put_contents($archivo, $pem, LOCK_EX);
+      chmod($archivo, 0600);
+    }
+    $config['simple_oauth.settings']["{$tipo}_key"] = $archivo;
+  }
+}
+unset($oauth_keys);
+
 // Ajustes locales opcionales (no se versionan).
 if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
   include $app_root . '/' . $site_path . '/settings.local.php';
