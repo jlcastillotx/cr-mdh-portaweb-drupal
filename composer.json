@@ -17,6 +17,7 @@
     "require": {
         "composer/installers": "^2.3",
         "drupal/canvas": "^1.14",
+        "drupal/canvas_override": "^1.0",
         "drupal/core-composer-scaffold": "^11.4",
         "drupal/core-project-message": "^11.4",
         "drupal/core-recipe-unpack": "^11.4",
@@ -25,9 +26,11 @@
         "drupal/jsonapi_menu_items": "^1.2",
         "drupal/jsonapi_views": "^1.2",
         "drupal/menu_item_extras": "^3.2",
+        "drupal/pathauto": "^1.16",
         "drupal/s3fs": "^3.13",
         "drupal/simple_oauth": "^6.1",
         "drupal/simple_oauth_password_grant": "^2.1",
+        "drupal/single_content_sync": "^1.4",
         "drush/drush": "^13.8"
     },
     "conflict": {
